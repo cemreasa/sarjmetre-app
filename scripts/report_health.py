@@ -14,7 +14,7 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import DOCS_V1_DIR, read_json  # noqa: E402
+from common import DOCS_V1_DIR, now_istanbul, parse_iso, read_json  # noqa: E402
 
 TITLE = "Şarjmetre: fiyat verisi ilginizi bekliyor"
 
@@ -50,8 +50,16 @@ def sync(alerts: list[str], api) -> str:
     return "updated"
 
 
+def fuel_alerts(feed: dict | None, now) -> list[str]:
+    checked = parse_iso((feed or {}).get("checkedAt"))
+    if checked and (now - checked).days < 3:
+        return []
+    return ["akaryakit: yakıt fiyatları 3 gündür okunamıyor (scripts/fetch_fuel.py)."]
+
+
 def main() -> int:
     alerts = (read_json(DOCS_V1_DIR / "health.json") or {}).get("alerts") or []
+    alerts += fuel_alerts(read_json(DOCS_V1_DIR / "fuel.json"), now_istanbul())
     print("\n".join(alerts) or "Sorun yok.")
     token, repo = os.environ.get("GITHUB_TOKEN"), os.environ.get("GITHUB_REPOSITORY")
     if not token or not repo:
