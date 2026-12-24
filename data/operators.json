@@ -175,8 +175,8 @@
       "key": "miggo", "name": "Miggo", "colorHex": "#F7BE00", "website": "https://www.mig-go.com",
       "priceSourceUrl": "https://www.mig-go.com/",
       "scraper": {"enabled": true, "url": "https://www.mig-go.com/",
-                  "ac": {"labels": ["(?<!yuksek )hizli sarj etme"], "stop": "yuksek|\\bdc\\b"},
-                  "dc": {"labels": ["yuksek hizli sarj etme"]}}
+                  "ac": {"labels": ["\\bac tarife"], "stop": "\\bdc tarife"},
+                  "dc": {"labels": ["\\bdc tarife"]}}
     },
     {
       "key": "neva-sarj", "name": "Neva Şarj", "colorHex": "#97D9BA", "website": "https://nevasarj.com",
