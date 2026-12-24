@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T14:21:45+03:00",
+  "updatedAt": "2026-12-24T18:53:44+03:00",
   "currency": "TRY",
   "vatIncluded": true,
   "operators": [
@@ -45,8 +45,8 @@
         "changedAt": null
       },
       "sourceUrl": "https://www.aksasarj.com.tr/tr/ucretler",
-      "sourceType": "manual",
-      "checkedAt": "2026-12-24T14:00:00+03:00",
+      "sourceType": "official",
+      "checkedAt": "2026-12-24T18:53:44+03:00",
       "stale": false,
       "note": "Fiyat istasyona ve şarjın başladığı saate göre değişir."
     },
@@ -91,8 +91,8 @@
         "changedAt": null
       },
       "sourceUrl": "https://beefull.com/tarifeler/elektrikli-arac-tarifesi/",
-      "sourceType": "manual",
-      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceType": "official",
+      "checkedAt": "2026-12-24T18:53:44+03:00",
       "stale": false,
       "note": null
     },
@@ -114,8 +114,8 @@
         "changedAt": null
       },
       "sourceUrl": "https://cv-charging.com/tr/arac-sarj-tarifeleri",
-      "sourceType": "manual",
-      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceType": "official",
+      "checkedAt": "2026-12-24T18:53:44+03:00",
       "stale": false,
       "note": null
     },
@@ -137,8 +137,8 @@
         "changedAt": null
       },
       "sourceUrl": "https://dcharge.com.tr/tarifeler",
-      "sourceType": "manual",
-      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceType": "official",
+      "checkedAt": "2026-12-24T18:53:44+03:00",
       "stale": false,
       "note": "Fiyat lokasyon ve sokete göre değişebilir."
     },
@@ -160,8 +160,8 @@
         "changedAt": null
       },
       "sourceUrl": "https://www.efish.com.tr/tr/fiyatlandirma/",
-      "sourceType": "manual",
-      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceType": "official",
+      "checkedAt": "2026-12-24T18:53:44+03:00",
       "stale": false,
       "note": null
     },
@@ -201,8 +201,8 @@
         "changedAt": null
       },
       "sourceUrl": "https://www.enyakit.com.tr/ucretlendirme",
-      "sourceType": "manual",
-      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceType": "official",
+      "checkedAt": "2026-12-24T18:53:44+03:00",
       "stale": false,
       "note": "Ağın tamamı DC hızlı şarj."
     },
@@ -253,6 +253,29 @@
       "note": "Kampanyalı bazı istasyonlarda DC 11,99, AC 7,99 TL."
     },
     {
+      "key": "i-sarj",
+      "name": "i-Şarj",
+      "colorHex": "#D81F25",
+      "website": "https://www.isarj.com",
+      "ac": {
+        "price": 9.98,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 13.49,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://www.isarj.com/tarifeler/",
+      "sourceType": "official",
+      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "stale": false,
+      "note": null
+    },
+    {
       "key": "lumicle",
       "name": "Lumicle",
       "colorHex": "#1B723B",
@@ -269,9 +292,9 @@
         "previousPrice": null,
         "changedAt": null
       },
-      "sourceUrl": "https://lumicle.com.tr/",
-      "sourceType": "manual",
-      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceUrl": "https://lumicle.com.tr",
+      "sourceType": "official",
+      "checkedAt": "2026-12-24T18:53:44+03:00",
       "stale": false,
       "note": null
     },
@@ -316,8 +339,8 @@
         "changedAt": null
       },
       "sourceUrl": "https://mkssarj.com/tarife",
-      "sourceType": "manual",
-      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceType": "official",
+      "checkedAt": "2026-12-24T18:53:44+03:00",
       "stale": false,
       "note": null
     },
@@ -339,8 +362,8 @@
         "changedAt": null
       },
       "sourceUrl": "https://www.nevasarj.com/sayfalar/istasyonlarimiz/arac-sarj-ac-dc-kwh-fiyat-tarifeleri.html",
-      "sourceType": "manual",
-      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceType": "official",
+      "checkedAt": "2026-12-24T18:53:44+03:00",
       "stale": false,
       "note": null
     },
@@ -362,8 +385,8 @@
         "changedAt": null
       },
       "sourceUrl": "https://oncharge.com.tr/fiyatlar",
-      "sourceType": "manual",
-      "checkedAt": "2026-12-24T14:00:00+03:00",
+      "sourceType": "official",
+      "checkedAt": "2026-12-24T18:53:44+03:00",
       "stale": false,
       "note": "Lokasyon veya sokete göre değişebilir."
     },
@@ -385,8 +408,8 @@
         "changedAt": null
       },
       "sourceUrl": "https://www.oto-jet.com.tr/fiyatlarimiz",
-      "sourceType": "manual",
-      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceType": "official",
+      "checkedAt": "2026-12-24T18:53:44+03:00",
       "stale": false,
       "note": null
     },
@@ -408,8 +431,8 @@
         "changedAt": null
       },
       "sourceUrl": "https://otopriz.com.tr/uyelik-ve-tarifeler",
-      "sourceType": "manual",
-      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceType": "official",
+      "checkedAt": "2026-12-24T18:53:44+03:00",
       "stale": false,
       "note": "Alt uç lokasyon bazlı indirimli fiyattır."
     },
@@ -431,8 +454,8 @@
         "changedAt": null
       },
       "sourceUrl": "https://www.otowatt.com.tr/tarifelerimiz",
-      "sourceType": "manual",
-      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceType": "official",
+      "checkedAt": "2026-12-24T18:53:44+03:00",
       "stale": false,
       "note": "Bazı lokasyonlarda indirimli: AC 9,49 / DC 10,99 TL."
     },
@@ -454,8 +477,8 @@
         "changedAt": null
       },
       "sourceUrl": "https://ovolt.com.tr/tarifeler",
-      "sourceType": "manual",
-      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceType": "official",
+      "checkedAt": "2026-12-24T18:53:44+03:00",
       "stale": false,
       "note": "DC fiyatı istasyona göre değişir."
     },
@@ -477,8 +500,8 @@
         "changedAt": "2026-09-21T00:00:00+03:00"
       },
       "sourceUrl": "https://www.petrolofisi.com.tr/urun-ve-hizmetler/e-power",
-      "sourceType": "manual",
-      "checkedAt": "2026-12-24T13:40:00+03:00",
+      "sourceType": "official",
+      "checkedAt": "2026-12-24T18:53:44+03:00",
       "stale": false,
       "note": "Fiyat soket tipine göre değişebilir."
     },
@@ -500,8 +523,8 @@
         "changedAt": null
       },
       "sourceUrl": "https://powersarj.com/fiyatlandirma/",
-      "sourceType": "manual",
-      "checkedAt": "2026-12-24T13:40:00+03:00",
+      "sourceType": "official",
+      "checkedAt": "2026-12-24T18:53:44+03:00",
       "stale": false,
       "note": null
     },
@@ -523,8 +546,8 @@
         "changedAt": null
       },
       "sourceUrl": "https://rstchargepoint.com/",
-      "sourceType": "manual",
-      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceType": "official",
+      "checkedAt": "2026-12-24T18:53:44+03:00",
       "stale": false,
       "note": null
     },
@@ -546,8 +569,8 @@
         "changedAt": null
       },
       "sourceUrl": "https://www.sarjmatik.com.tr/ChargingPrices/",
-      "sourceType": "manual",
-      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceType": "official",
+      "checkedAt": "2026-12-24T18:53:44+03:00",
       "stale": false,
       "note": null
     },
@@ -610,8 +633,8 @@
         "changedAt": null
       },
       "sourceUrl": "https://toger.co/en",
-      "sourceType": "manual",
-      "checkedAt": "2026-12-24T13:40:00+03:00",
+      "sourceType": "official",
+      "checkedAt": "2026-12-24T18:53:44+03:00",
       "stale": false,
       "note": null
     },
@@ -633,8 +656,8 @@
         "changedAt": null
       },
       "sourceUrl": "https://torasarj.com/fiyatlar/",
-      "sourceType": "manual",
-      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceType": "official",
+      "checkedAt": "2026-12-24T18:53:44+03:00",
       "stale": false,
       "note": null
     },
@@ -656,8 +679,8 @@
         "changedAt": null
       },
       "sourceUrl": "https://trugo.com.tr/price",
-      "sourceType": "manual",
-      "checkedAt": "2026-12-24T13:40:00+03:00",
+      "sourceType": "official",
+      "checkedAt": "2026-12-24T18:53:44+03:00",
       "stale": false,
       "note": "DC fiyatı lokasyona göre aralık içinde değişir."
     },
@@ -679,8 +702,8 @@
         "changedAt": null
       },
       "sourceUrl": "https://tuncmatikcharge.com/fiyatlar/",
-      "sourceType": "manual",
-      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceType": "official",
+      "checkedAt": "2026-12-24T18:53:44+03:00",
       "stale": false,
       "note": null
     },
@@ -701,9 +724,9 @@
         "previousPrice": null,
         "changedAt": null
       },
-      "sourceUrl": "https://varr.com.tr/ac-hizli-sarj-10",
-      "sourceType": "manual",
-      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceUrl": "https://varr.com.tr/",
+      "sourceType": "official",
+      "checkedAt": "2026-12-24T18:53:44+03:00",
       "stale": false,
       "note": "DC fiyatı doğrulanamadı; Varr uygulamasından bakın."
     },
@@ -748,8 +771,8 @@
         "changedAt": null
       },
       "sourceUrl": "https://www.watmobilite.com/cozumler/kamusal-alanlar",
-      "sourceType": "manual",
-      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceType": "official",
+      "checkedAt": "2026-12-24T18:53:44+03:00",
       "stale": false,
       "note": "Fiyat lokasyona göre aralık içinde değişir."
     },
@@ -771,8 +794,8 @@
         "changedAt": null
       },
       "sourceUrl": "https://www.zeplinenerji.com/",
-      "sourceType": "manual",
-      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceType": "official",
+      "checkedAt": "2026-12-24T18:53:44+03:00",
       "stale": false,
       "note": null
     },
@@ -794,8 +817,8 @@
         "changedAt": null
       },
       "sourceUrl": "https://zes.net/tr/fiyatlandirma",
-      "sourceType": "manual",
-      "checkedAt": "2026-12-19T01:40:00+03:00",
+      "sourceType": "official",
+      "checkedAt": "2026-12-24T18:53:44+03:00",
       "stale": false,
       "note": "Fiyat lokasyona göre değişebilir."
     }
