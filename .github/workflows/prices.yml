@@ -15,6 +15,7 @@ on:
     paths:
       - "data/prices_manual.json"
       - "data/operators.json"
+      - ".github/workflows/prices.yml"
   workflow_dispatch:
 
 # İki iş akışı da docs/ ve data/state/ yazar → aynı grupta sırayla çalışırlar.
@@ -33,13 +34,13 @@ jobs:
       changed: ${{ steps.commit.outputs.changed }}
     steps:
       - name: Depoyu al (main'in en güncel hali)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           ref: main
           fetch-depth: 20
 
       - name: Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -77,7 +78,10 @@ jobs:
 
   deploy:
     needs: prices
-    if: needs.prices.outputs.changed == 'true'
+    if: needs.prices.outputs.changed == 'true' || github.event_name != 'schedule'
+    concurrency:
+      group: sarjmetre-pages
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -86,21 +90,45 @@ jobs:
       id-token: write
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.retry2.outputs.page_url || steps.retry1.outputs.page_url || steps.deployment.outputs.page_url }}
     steps:
       - name: Yeni commit'i al
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           ref: main
 
       - name: Pages yapılandır
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       - name: docs/ klasörünü paketle
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: docs
 
+      # GitHub yeni yüklenen paketi bazen birkaç saniye bulamıyor; bekleyip yeniden denenir.
+      - name: Paketin hazır olmasını bekle
+        run: sleep 10
+
       - name: GitHub Pages'e yayınla
         id: deployment
-        uses: actions/deploy-pages@v4
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+
+      - name: Olmadıysa 45 sn bekle
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 45
+
+      - name: Yeniden dene
+        id: retry1
+        if: steps.deployment.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+
+      - name: Yine olmadıysa 2 dk bekle
+        if: steps.retry1.outcome == 'failure'
+        run: sleep 120
+
+      - name: Son deneme
+        id: retry2
+        if: steps.retry1.outcome == 'failure'
+        uses: actions/deploy-pages@v5
