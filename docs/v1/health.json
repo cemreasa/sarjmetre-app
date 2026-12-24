@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T20:03:49+03:00",
+  "generatedAt": "2026-12-24T23:27:57+03:00",
   "summary": {
-    "ok": 27,
+    "ok": 29,
     "waiting": 0,
-    "failed": 6,
+    "failed": 4,
     "manual": 9,
     "total": 42,
     "published": 36
@@ -21,7 +21,7 @@
       "hiddenBecauseOld": false,
       "error": null,
       "url": "https://zes.net/tr/fiyatlandirma",
-      "lastSuccessAt": "2026-12-24T20:03:49+03:00",
+      "lastSuccessAt": "2026-12-24T23:27:57+03:00",
       "consecutiveFailures": 0,
       "failingSince": null,
       "manualCheckedAt": "2026-12-19T01:40:00+03:00"
@@ -33,7 +33,7 @@
       "hiddenBecauseOld": false,
       "error": null,
       "url": "https://trugo.com.tr/price",
-      "lastSuccessAt": "2026-12-24T20:03:49+03:00",
+      "lastSuccessAt": "2026-12-24T23:27:57+03:00",
       "consecutiveFailures": 0,
       "failingSince": null,
       "manualCheckedAt": "2026-12-24T13:40:00+03:00"
@@ -46,7 +46,7 @@
       "error": "robots.txt bu sayfaya izin vermiyor",
       "url": "https://esarj.com/fiyatlandirma",
       "lastSuccessAt": null,
-      "consecutiveFailures": 4,
+      "consecutiveFailures": 5,
       "failingSince": "2026-12-24T18:53:44+03:00",
       "manualCheckedAt": "2026-12-24T13:40:00+03:00"
     },
@@ -57,7 +57,7 @@
       "hiddenBecauseOld": false,
       "error": null,
       "url": "https://www.watmobilite.com/cozumler/kamusal-alanlar",
-      "lastSuccessAt": "2026-12-24T20:03:49+03:00",
+      "lastSuccessAt": "2026-12-24T23:27:57+03:00",
       "consecutiveFailures": 0,
       "failingSince": null,
       "manualCheckedAt": "2026-12-24T14:20:00+03:00"
@@ -69,7 +69,7 @@
       "hiddenBecauseOld": false,
       "error": null,
       "url": "https://otopriz.com.tr/uyelik-ve-tarifeler",
-      "lastSuccessAt": "2026-12-24T20:03:49+03:00",
+      "lastSuccessAt": "2026-12-24T23:27:57+03:00",
       "consecutiveFailures": 0,
       "failingSince": null,
       "manualCheckedAt": "2026-12-24T14:20:00+03:00"
@@ -94,7 +94,7 @@
       "error": "HTTP 429",
       "url": "https://www.voltrun.com/tr/tarifeler",
       "lastSuccessAt": null,
-      "consecutiveFailures": 4,
+      "consecutiveFailures": 5,
       "failingSince": "2026-12-24T18:53:44+03:00",
       "manualCheckedAt": "2026-12-24T14:20:00+03:00"
     },
@@ -105,7 +105,7 @@
       "hiddenBecauseOld": false,
       "error": null,
       "url": "https://www.enyakit.com.tr/ucretlendirme",
-      "lastSuccessAt": "2026-12-24T20:03:49+03:00",
+      "lastSuccessAt": "2026-12-24T23:27:57+03:00",
       "consecutiveFailures": 0,
       "failingSince": null,
       "manualCheckedAt": "2026-12-24T14:20:00+03:00"
@@ -117,7 +117,7 @@
       "hiddenBecauseOld": false,
       "error": null,
       "url": "https://ovolt.com.tr/tarifeler",
-      "lastSuccessAt": "2026-12-24T20:03:49+03:00",
+      "lastSuccessAt": "2026-12-24T23:27:57+03:00",
       "consecutiveFailures": 0,
       "failingSince": null,
       "manualCheckedAt": "2026-12-24T14:20:00+03:00"
@@ -129,7 +129,7 @@
       "hiddenBecauseOld": false,
       "error": null,
       "url": "https://oncharge.com.tr/fiyatlar",
-      "lastSuccessAt": "2026-12-24T20:03:49+03:00",
+      "lastSuccessAt": "2026-12-24T23:27:57+03:00",
       "consecutiveFailures": 0,
       "failingSince": null,
       "manualCheckedAt": "2026-12-24T14:00:00+03:00"
@@ -141,7 +141,7 @@
       "hiddenBecauseOld": false,
       "error": null,
       "url": "https://www.oto-jet.com.tr/fiyatlarimiz",
-      "lastSuccessAt": "2026-12-24T20:03:49+03:00",
+      "lastSuccessAt": "2026-12-24T23:27:57+03:00",
       "consecutiveFailures": 0,
       "failingSince": null,
       "manualCheckedAt": "2026-12-24T14:20:00+03:00"
@@ -165,7 +165,7 @@
       "hiddenBecauseOld": false,
       "error": null,
       "url": "https://dcharge.com.tr/tarifeler",
-      "lastSuccessAt": "2026-12-24T20:03:49+03:00",
+      "lastSuccessAt": "2026-12-24T23:27:57+03:00",
       "consecutiveFailures": 0,
       "failingSince": null,
       "manualCheckedAt": "2026-12-24T14:20:00+03:00"
@@ -177,7 +177,7 @@
       "hiddenBecauseOld": false,
       "error": null,
       "url": "https://www.zeplinenerji.com/",
-      "lastSuccessAt": "2026-12-24T20:03:49+03:00",
+      "lastSuccessAt": "2026-12-24T23:27:57+03:00",
       "consecutiveFailures": 0,
       "failingSince": null,
       "manualCheckedAt": "2026-12-24T14:20:00+03:00"
@@ -190,7 +190,7 @@
       "error": "sayfada 'kWh' geçmiyor (içerik JS ile yükleniyor olabilir)",
       "url": "https://www.shell.com.tr/suruculer/shell-recharge-turkiye/fiyat-tarifesi.html",
       "lastSuccessAt": null,
-      "consecutiveFailures": 4,
+      "consecutiveFailures": 5,
       "failingSince": "2026-12-24T18:53:44+03:00",
       "manualCheckedAt": "2026-09-21T00:00:00+03:00"
     },
@@ -213,7 +213,7 @@
       "hiddenBecauseOld": false,
       "error": null,
       "url": "https://tuncmatikcharge.com/fiyatlar/",
-      "lastSuccessAt": "2026-12-24T20:03:49+03:00",
+      "lastSuccessAt": "2026-12-24T23:27:57+03:00",
       "consecutiveFailures": 0,
       "failingSince": null,
       "manualCheckedAt": "2026-12-24T14:20:00+03:00"
@@ -225,7 +225,7 @@
       "hiddenBecauseOld": false,
       "error": null,
       "url": "https://www.otowatt.com.tr/tarifelerimiz",
-      "lastSuccessAt": "2026-12-24T20:03:49+03:00",
+      "lastSuccessAt": "2026-12-24T23:27:57+03:00",
       "consecutiveFailures": 0,
       "failingSince": null,
       "manualCheckedAt": "2026-12-24T14:20:00+03:00"
@@ -249,7 +249,7 @@
       "hiddenBecauseOld": false,
       "error": null,
       "url": "https://beefull.com/tarifeler/elektrikli-arac-tarifesi/",
-      "lastSuccessAt": "2026-12-24T20:03:49+03:00",
+      "lastSuccessAt": "2026-12-24T23:27:57+03:00",
       "consecutiveFailures": 0,
       "failingSince": null,
       "manualCheckedAt": "2026-12-24T14:20:00+03:00"
@@ -261,21 +261,21 @@
       "hiddenBecauseOld": false,
       "error": null,
       "url": "https://www.aksasarj.com.tr/tr/ucretler",
-      "lastSuccessAt": "2026-12-24T20:03:49+03:00",
+      "lastSuccessAt": "2026-12-24T23:27:57+03:00",
       "consecutiveFailures": 0,
       "failingSince": null,
       "manualCheckedAt": "2026-12-24T14:00:00+03:00"
     },
     {
       "key": "mks-sarj",
-      "status": "failed",
-      "publishedFrom": "carried",
+      "status": "ok",
+      "publishedFrom": "official",
       "hiddenBecauseOld": false,
-      "error": "HTTP 522",
+      "error": null,
       "url": "https://mkssarj.com/tarife",
-      "lastSuccessAt": "2026-12-24T20:00:25+03:00",
-      "consecutiveFailures": 1,
-      "failingSince": "2026-12-24T20:03:49+03:00",
+      "lastSuccessAt": "2026-12-24T23:27:57+03:00",
+      "consecutiveFailures": 0,
+      "failingSince": null,
       "manualCheckedAt": "2026-12-24T14:20:00+03:00"
     },
     {
@@ -285,7 +285,7 @@
       "hiddenBecauseOld": false,
       "error": null,
       "url": "https://toger.co/en",
-      "lastSuccessAt": "2026-12-24T20:03:49+03:00",
+      "lastSuccessAt": "2026-12-24T23:27:57+03:00",
       "consecutiveFailures": 0,
       "failingSince": null,
       "manualCheckedAt": "2026-12-24T13:40:00+03:00"
@@ -297,7 +297,7 @@
       "hiddenBecauseOld": false,
       "error": null,
       "url": "https://cv-charging.com/tr/arac-sarj-tarifeleri",
-      "lastSuccessAt": "2026-12-24T20:03:49+03:00",
+      "lastSuccessAt": "2026-12-24T23:27:57+03:00",
       "consecutiveFailures": 0,
       "failingSince": null,
       "manualCheckedAt": "2026-12-24T14:20:00+03:00"
@@ -309,7 +309,7 @@
       "hiddenBecauseOld": false,
       "error": null,
       "url": "https://www.mig-go.com/",
-      "lastSuccessAt": "2026-12-24T20:03:49+03:00",
+      "lastSuccessAt": "2026-12-24T23:27:57+03:00",
       "consecutiveFailures": 0,
       "failingSince": null,
       "manualCheckedAt": "2026-12-24T14:20:00+03:00"
@@ -321,7 +321,7 @@
       "hiddenBecauseOld": false,
       "error": null,
       "url": "https://www.nevasarj.com/sayfalar/istasyonlarimiz/arac-sarj-ac-dc-kwh-fiyat-tarifeleri.html",
-      "lastSuccessAt": "2026-12-24T20:03:49+03:00",
+      "lastSuccessAt": "2026-12-24T23:27:57+03:00",
       "consecutiveFailures": 0,
       "failingSince": null,
       "manualCheckedAt": "2026-12-24T14:20:00+03:00"
@@ -333,21 +333,21 @@
       "hiddenBecauseOld": false,
       "error": null,
       "url": "https://powersarj.com/fiyatlandirma/",
-      "lastSuccessAt": "2026-12-24T20:03:49+03:00",
+      "lastSuccessAt": "2026-12-24T23:27:57+03:00",
       "consecutiveFailures": 0,
       "failingSince": null,
       "manualCheckedAt": "2026-12-24T13:40:00+03:00"
     },
     {
       "key": "sarjon",
-      "status": "failed",
-      "publishedFrom": "manual",
+      "status": "ok",
+      "publishedFrom": "official",
       "hiddenBecauseOld": false,
-      "error": "robots.txt bu sayfaya izin vermiyor",
+      "error": null,
       "url": "https://sarjon.com.tr/fiyatlar/",
-      "lastSuccessAt": null,
-      "consecutiveFailures": 4,
-      "failingSince": "2026-12-24T18:53:44+03:00",
+      "lastSuccessAt": "2026-12-24T23:27:57+03:00",
+      "consecutiveFailures": 0,
+      "failingSince": null,
       "manualCheckedAt": "2026-12-24T14:20:00+03:00"
     },
     {
@@ -357,7 +357,7 @@
       "hiddenBecauseOld": false,
       "error": null,
       "url": "https://www.petrolofisi.com.tr/urun-ve-hizmetler/e-power",
-      "lastSuccessAt": "2026-12-24T20:03:49+03:00",
+      "lastSuccessAt": "2026-12-24T23:27:57+03:00",
       "consecutiveFailures": 0,
       "failingSince": null,
       "manualCheckedAt": "2026-12-24T13:40:00+03:00"
@@ -381,7 +381,7 @@
       "hiddenBecauseOld": false,
       "error": null,
       "url": "https://www.isarj.com/tarifeler/",
-      "lastSuccessAt": "2026-12-24T20:03:49+03:00",
+      "lastSuccessAt": "2026-12-24T23:27:57+03:00",
       "consecutiveFailures": 0,
       "failingSince": null,
       "manualCheckedAt": null
@@ -393,7 +393,7 @@
       "hiddenBecauseOld": false,
       "error": null,
       "url": "https://www.sarjmatik.com.tr/ChargingPrices/",
-      "lastSuccessAt": "2026-12-24T20:03:49+03:00",
+      "lastSuccessAt": "2026-12-24T23:27:57+03:00",
       "consecutiveFailures": 0,
       "failingSince": null,
       "manualCheckedAt": "2026-12-24T14:20:00+03:00"
@@ -405,7 +405,7 @@
       "hiddenBecauseOld": false,
       "error": null,
       "url": "https://lumicle.com.tr",
-      "lastSuccessAt": "2026-12-24T20:03:49+03:00",
+      "lastSuccessAt": "2026-12-24T23:27:57+03:00",
       "consecutiveFailures": 0,
       "failingSince": null,
       "manualCheckedAt": "2026-12-24T14:20:00+03:00"
@@ -417,7 +417,7 @@
       "hiddenBecauseOld": false,
       "error": null,
       "url": "https://torasarj.com/fiyatlar/",
-      "lastSuccessAt": "2026-12-24T20:03:49+03:00",
+      "lastSuccessAt": "2026-12-24T23:27:57+03:00",
       "consecutiveFailures": 0,
       "failingSince": null,
       "manualCheckedAt": "2026-12-24T14:20:00+03:00"
@@ -429,7 +429,7 @@
       "hiddenBecauseOld": false,
       "error": null,
       "url": "https://www.efish.com.tr/tr/fiyatlandirma/",
-      "lastSuccessAt": "2026-12-24T20:03:49+03:00",
+      "lastSuccessAt": "2026-12-24T23:27:57+03:00",
       "consecutiveFailures": 0,
       "failingSince": null,
       "manualCheckedAt": "2026-12-24T14:20:00+03:00"
@@ -442,7 +442,7 @@
       "error": "HTTP 429",
       "url": "https://www.adze.com/tr/fiyat-tarifesi",
       "lastSuccessAt": null,
-      "consecutiveFailures": 4,
+      "consecutiveFailures": 5,
       "failingSince": "2026-12-24T18:53:44+03:00",
       "manualCheckedAt": "2026-12-24T14:20:00+03:00"
     },
@@ -453,7 +453,7 @@
       "hiddenBecauseOld": false,
       "error": null,
       "url": "https://varr.com.tr/",
-      "lastSuccessAt": "2026-12-24T20:03:49+03:00",
+      "lastSuccessAt": "2026-12-24T23:27:57+03:00",
       "consecutiveFailures": 0,
       "failingSince": null,
       "manualCheckedAt": "2026-12-24T14:20:00+03:00"
@@ -489,7 +489,7 @@
       "hiddenBecauseOld": false,
       "error": null,
       "url": "https://rstchargepoint.com/",
-      "lastSuccessAt": "2026-12-24T20:03:49+03:00",
+      "lastSuccessAt": "2026-12-24T23:27:57+03:00",
       "consecutiveFailures": 0,
       "failingSince": null,
       "manualCheckedAt": "2026-12-24T14:20:00+03:00"
