@@ -1,0 +1,717 @@
+{
+ "schemaVersion": 1,
+ "updatedAt": "2026-12-24T00:30:00+03:00",
+ "vehicleClass": 1,
+ "reviewAfter": "2027-01-01T00:00:00+03:00",
+ "note": "Otomobil (1. sınıf), KDV dahil. Ara gişelerde yaklaşık değerdir.",
+ "sourceUrl": "https://www.kgm.gov.tr",
+ "tolls": [
+  {
+   "id": "15-temmuz",
+   "name": "15 Temmuz Şehitler Köprüsü",
+   "kind": "point",
+   "price": 59,
+   "effectiveFrom": "2026-01-01T00:00:00+03:00",
+   "minimum": null,
+   "points": [
+    {
+     "lat": 41.0456,
+     "lng": 29.034,
+     "radius": 450,
+     "startsAt": 0,
+     "endsAt": 59
+    }
+   ]
+  },
+  {
+   "id": "fsm",
+   "name": "Fatih Sultan Mehmet Köprüsü",
+   "kind": "point",
+   "price": 59,
+   "effectiveFrom": "2026-01-01T00:00:00+03:00",
+   "minimum": null,
+   "points": [
+    {
+     "lat": 41.0913,
+     "lng": 29.0614,
+     "radius": 450,
+     "startsAt": 0,
+     "endsAt": 59
+    }
+   ]
+  },
+  {
+   "id": "avrasya",
+   "name": "Avrasya Tüneli (gündüz)",
+   "kind": "point",
+   "price": 330,
+   "effectiveFrom": "2026-07-01T00:00:00+03:00",
+   "minimum": null,
+   "points": [
+    {
+     "lat": 41.0045,
+     "lng": 29.0,
+     "radius": 700,
+     "startsAt": 0,
+     "endsAt": 330
+    }
+   ]
+  },
+  {
+   "id": "osmangazi",
+   "name": "Osmangazi Köprüsü",
+   "kind": "point",
+   "price": 1170,
+   "effectiveFrom": "2026-07-01T00:00:00+03:00",
+   "minimum": null,
+   "points": [
+    {
+     "lat": 40.7546,
+     "lng": 29.5156,
+     "radius": 700,
+     "startsAt": 0,
+     "endsAt": 1170
+    }
+   ]
+  },
+  {
+   "id": "1915-canakkale",
+   "name": "1915 Çanakkale Köprüsü",
+   "kind": "point",
+   "price": 1170,
+   "effectiveFrom": "2026-07-01T00:00:00+03:00",
+   "minimum": null,
+   "points": [
+    {
+     "lat": 40.3402,
+     "lng": 26.6358,
+     "radius": 900,
+     "startsAt": 0,
+     "endsAt": 1170
+    }
+   ]
+  },
+  {
+   "id": "anadolu",
+   "name": "Anadolu Otoyolu (İstanbul–Ankara)",
+   "kind": "section",
+   "price": null,
+   "effectiveFrom": "2026-01-01T00:00:00+03:00",
+   "minimum": 45,
+   "points": [
+    {
+     "lat": 40.9734,
+     "lng": 29.2205,
+     "radius": 450,
+     "startsAt": 0,
+     "endsAt": 49
+    },
+    {
+     "lat": 40.7693,
+     "lng": 29.797,
+     "radius": 450,
+     "startsAt": 49,
+     "endsAt": 73
+    },
+    {
+     "lat": 40.6922,
+     "lng": 30.2829,
+     "radius": 450,
+     "startsAt": 73,
+     "endsAt": 89
+    },
+    {
+     "lat": 40.7032,
+     "lng": 30.313,
+     "radius": 450,
+     "startsAt": 73,
+     "endsAt": 89
+    },
+    {
+     "lat": 40.7174,
+     "lng": 30.43,
+     "radius": 450,
+     "startsAt": 89,
+     "endsAt": 134
+    },
+    {
+     "lat": 40.7541,
+     "lng": 30.6987,
+     "radius": 450,
+     "startsAt": 89,
+     "endsAt": 134
+    },
+    {
+     "lat": 40.8043,
+     "lng": 30.8543,
+     "radius": 450,
+     "startsAt": 89,
+     "endsAt": 134
+    },
+    {
+     "lat": 40.7899,
+     "lng": 31.243,
+     "radius": 450,
+     "startsAt": 134,
+     "endsAt": 289
+    },
+    {
+     "lat": 40.7654,
+     "lng": 31.6387,
+     "radius": 450,
+     "startsAt": 289,
+     "endsAt": 325
+    },
+    {
+     "lat": 40.7427,
+     "lng": 31.8597,
+     "radius": 450,
+     "startsAt": 289,
+     "endsAt": 325
+    },
+    {
+     "lat": 40.7508,
+     "lng": 32.0838,
+     "radius": 450,
+     "startsAt": 289,
+     "endsAt": 325
+    },
+    {
+     "lat": 40.6111,
+     "lng": 32.2548,
+     "radius": 450,
+     "startsAt": 325,
+     "endsAt": 338
+    },
+    {
+     "lat": 40.4665,
+     "lng": 32.3619,
+     "radius": 450,
+     "startsAt": 325,
+     "endsAt": 338
+    },
+    {
+     "lat": 40.2415,
+     "lng": 32.5043,
+     "radius": 450,
+     "startsAt": 325,
+     "endsAt": 338
+    }
+   ]
+  },
+  {
+   "id": "kmo-anadolu",
+   "name": "Kuzey Marmara Otoyolu (Anadolu)",
+   "kind": "section",
+   "price": null,
+   "effectiveFrom": "2026-07-01T00:00:00+03:00",
+   "minimum": 45,
+   "points": [
+    {
+     "lat": 40.9273,
+     "lng": 29.4381,
+     "radius": 450,
+     "startsAt": 0,
+     "endsAt": 120
+    },
+    {
+     "lat": 40.8891,
+     "lng": 29.7106,
+     "radius": 450,
+     "startsAt": 120,
+     "endsAt": 260
+    },
+    {
+     "lat": 40.7949,
+     "lng": 30.0753,
+     "radius": 450,
+     "startsAt": 310,
+     "endsAt": 400
+    },
+    {
+     "lat": 40.8441,
+     "lng": 30.2861,
+     "radius": 450,
+     "startsAt": 400,
+     "endsAt": 480
+    },
+    {
+     "lat": 40.7791,
+     "lng": 30.522,
+     "radius": 450,
+     "startsAt": 480,
+     "endsAt": 600
+    }
+   ]
+  },
+  {
+   "id": "kmo-kopru",
+   "name": "Kuzey Marmara Otoyolu (Yavuz Sultan Selim Köprüsü dahil)",
+   "kind": "section",
+   "price": null,
+   "effectiveFrom": "2026-07-01T00:00:00+03:00",
+   "minimum": null,
+   "points": [
+    {
+     "lat": 41.235,
+     "lng": 28.8868,
+     "radius": 450,
+     "startsAt": 0,
+     "endsAt": 100
+    },
+    {
+     "lat": 41.2373,
+     "lng": 28.9082,
+     "radius": 450,
+     "startsAt": 0,
+     "endsAt": 100
+    },
+    {
+     "lat": 41.1971,
+     "lng": 29.1485,
+     "radius": 450,
+     "startsAt": 100,
+     "endsAt": 360
+    },
+    {
+     "lat": 41.1026,
+     "lng": 29.2913,
+     "radius": 450,
+     "startsAt": 360,
+     "endsAt": 520
+    },
+    {
+     "lat": 41.0895,
+     "lng": 29.2865,
+     "radius": 450,
+     "startsAt": 360,
+     "endsAt": 520
+    },
+    {
+     "lat": 41.0756,
+     "lng": 29.2788,
+     "radius": 450,
+     "startsAt": 360,
+     "endsAt": 520
+    }
+   ]
+  },
+  {
+   "id": "kmo-avrupa",
+   "name": "Kuzey Marmara Otoyolu (Avrupa)",
+   "kind": "section",
+   "price": null,
+   "effectiveFrom": "2026-07-01T00:00:00+03:00",
+   "minimum": null,
+   "points": [
+    {
+     "lat": 41.1934,
+     "lng": 28.5711,
+     "radius": 450,
+     "startsAt": 0,
+     "endsAt": 200
+    },
+    {
+     "lat": 41.1966,
+     "lng": 28.8242,
+     "radius": 450,
+     "startsAt": 200,
+     "endsAt": 260
+    }
+   ]
+  },
+  {
+   "id": "avrupa",
+   "name": "Avrupa Otoyolu (İstanbul–Edirne)",
+   "kind": "section",
+   "price": null,
+   "effectiveFrom": "2026-01-01T00:00:00+03:00",
+   "minimum": null,
+   "points": [
+    {
+     "lat": 41.1224,
+     "lng": 28.244,
+     "radius": 450,
+     "startsAt": 0,
+     "endsAt": 73
+    },
+    {
+     "lat": 41.2905,
+     "lng": 27.7803,
+     "radius": 450,
+     "startsAt": 73,
+     "endsAt": 168
+    }
+   ]
+  },
+  {
+   "id": "gebze-bursa",
+   "name": "Gebze–Bursa Otoyolu",
+   "kind": "section",
+   "price": null,
+   "effectiveFrom": "2026-07-01T00:00:00+03:00",
+   "minimum": null,
+   "points": [
+    {
+     "lat": 40.6843,
+     "lng": 29.468,
+     "radius": 450,
+     "startsAt": 0,
+     "endsAt": 65
+    },
+    {
+     "lat": 40.5246,
+     "lng": 29.3426,
+     "radius": 450,
+     "startsAt": 105,
+     "endsAt": 165
+    },
+    {
+     "lat": 40.3894,
+     "lng": 29.1399,
+     "radius": 450,
+     "startsAt": 225,
+     "endsAt": 260
+    },
+    {
+     "lat": 40.2819,
+     "lng": 28.995,
+     "radius": 450,
+     "startsAt": 260,
+     "endsAt": 370
+    }
+   ]
+  },
+  {
+   "id": "bursa-izmir",
+   "name": "Bursa–İzmir Otoyolu",
+   "kind": "section",
+   "price": null,
+   "effectiveFrom": "2026-07-01T00:00:00+03:00",
+   "minimum": null,
+   "points": [
+    {
+     "lat": 40.2721,
+     "lng": 28.6004,
+     "radius": 450,
+     "startsAt": 0,
+     "endsAt": 120
+    },
+    {
+     "lat": 40.2511,
+     "lng": 28.4545,
+     "radius": 450,
+     "startsAt": 120,
+     "endsAt": 260
+    },
+    {
+     "lat": 40.0413,
+     "lng": 28.2218,
+     "radius": 450,
+     "startsAt": 260,
+     "endsAt": 370
+    },
+    {
+     "lat": 39.9225,
+     "lng": 28.1331,
+     "radius": 450,
+     "startsAt": 370,
+     "endsAt": 490
+    },
+    {
+     "lat": 39.7578,
+     "lng": 27.9631,
+     "radius": 450,
+     "startsAt": 370,
+     "endsAt": 490
+    },
+    {
+     "lat": 39.6552,
+     "lng": 27.73,
+     "radius": 450,
+     "startsAt": 490,
+     "endsAt": 630
+    },
+    {
+     "lat": 39.3497,
+     "lng": 27.6293,
+     "radius": 450,
+     "startsAt": 745,
+     "endsAt": 800
+    },
+    {
+     "lat": 39.1809,
+     "lng": 27.6779,
+     "radius": 450,
+     "startsAt": 800,
+     "endsAt": 900
+    },
+    {
+     "lat": 38.9278,
+     "lng": 27.7032,
+     "radius": 450,
+     "startsAt": 900,
+     "endsAt": 985
+    },
+    {
+     "lat": 38.7807,
+     "lng": 27.6597,
+     "radius": 450,
+     "startsAt": 985,
+     "endsAt": 1045
+    },
+    {
+     "lat": 38.4869,
+     "lng": 27.5747,
+     "radius": 450,
+     "startsAt": 1210,
+     "endsAt": 1355
+    }
+   ]
+  },
+  {
+   "id": "izmir-aydin",
+   "name": "İzmir–Aydın Otoyolu",
+   "kind": "section",
+   "price": null,
+   "effectiveFrom": "2026-01-01T00:00:00+03:00",
+   "minimum": null,
+   "points": [
+    {
+     "lat": 38.0691,
+     "lng": 27.4112,
+     "radius": 450,
+     "startsAt": 0,
+     "endsAt": 73
+    }
+   ]
+  },
+  {
+   "id": "izmir-cesme",
+   "name": "İzmir–Çeşme Otoyolu",
+   "kind": "section",
+   "price": null,
+   "effectiveFrom": "2026-01-01T00:00:00+03:00",
+   "minimum": null,
+   "points": [
+    {
+     "lat": 38.2902,
+     "lng": 26.5558,
+     "radius": 450,
+     "startsAt": 0,
+     "endsAt": 53
+    }
+   ]
+  },
+  {
+   "id": "aydin-denizli",
+   "name": "Aydın–Denizli Otoyolu",
+   "kind": "section",
+   "price": null,
+   "effectiveFrom": "2026-07-01T00:00:00+03:00",
+   "minimum": null,
+   "points": [
+    {
+     "lat": 37.7964,
+     "lng": 27.9403,
+     "radius": 450,
+     "startsAt": 0,
+     "endsAt": 195
+    },
+    {
+     "lat": 37.9084,
+     "lng": 28.8522,
+     "radius": 450,
+     "startsAt": 285,
+     "endsAt": 470
+    }
+   ]
+  },
+  {
+   "id": "ankara-nigde",
+   "name": "Ankara–Niğde Otoyolu",
+   "kind": "section",
+   "price": null,
+   "effectiveFrom": "2026-07-01T00:00:00+03:00",
+   "minimum": null,
+   "points": [
+    {
+     "lat": 39.6774,
+     "lng": 32.7445,
+     "radius": 450,
+     "startsAt": 0,
+     "endsAt": 120
+    },
+    {
+     "lat": 39.4297,
+     "lng": 32.955,
+     "radius": 450,
+     "startsAt": 120,
+     "endsAt": 275
+    },
+    {
+     "lat": 39.2666,
+     "lng": 33.0962,
+     "radius": 450,
+     "startsAt": 120,
+     "endsAt": 275
+    },
+    {
+     "lat": 39.1827,
+     "lng": 33.3398,
+     "radius": 450,
+     "startsAt": 275,
+     "endsAt": 670
+    },
+    {
+     "lat": 39.1066,
+     "lng": 33.6487,
+     "radius": 450,
+     "startsAt": 275,
+     "endsAt": 670
+    },
+    {
+     "lat": 38.4448,
+     "lng": 34.433,
+     "radius": 450,
+     "startsAt": 670,
+     "endsAt": 925
+    }
+   ]
+  },
+  {
+   "id": "malkara-canakkale",
+   "name": "Malkara–Çanakkale Otoyolu",
+   "kind": "section",
+   "price": null,
+   "effectiveFrom": "2026-07-01T00:00:00+03:00",
+   "minimum": null,
+   "points": [
+    {
+     "lat": 40.8103,
+     "lng": 27.0356,
+     "radius": 450,
+     "startsAt": 0,
+     "endsAt": 175
+    },
+    {
+     "lat": 40.6033,
+     "lng": 26.9029,
+     "radius": 450,
+     "startsAt": 175,
+     "endsAt": 260
+    },
+    {
+     "lat": 40.3991,
+     "lng": 26.6158,
+     "radius": 450,
+     "startsAt": 260,
+     "endsAt": 315
+    }
+   ]
+  },
+  {
+   "id": "nigde-mersin-adana",
+   "name": "Niğde–Mersin–Adana Otoyolu",
+   "kind": "section",
+   "price": null,
+   "effectiveFrom": "2026-01-01T00:00:00+03:00",
+   "minimum": null,
+   "points": [
+    {
+     "lat": 37.6527,
+     "lng": 34.6993,
+     "radius": 450,
+     "startsAt": 0,
+     "endsAt": 100
+    },
+    {
+     "lat": 37.5919,
+     "lng": 34.7474,
+     "radius": 450,
+     "startsAt": 0,
+     "endsAt": 100
+    },
+    {
+     "lat": 37.1957,
+     "lng": 34.8398,
+     "radius": 450,
+     "startsAt": 100,
+     "endsAt": 185
+    },
+    {
+     "lat": 37.0305,
+     "lng": 35.2046,
+     "radius": 450,
+     "startsAt": 140,
+     "endsAt": 185
+    }
+   ]
+  },
+  {
+   "id": "adana-gaziantep",
+   "name": "Adana–Gaziantep Otoyolu",
+   "kind": "section",
+   "price": null,
+   "effectiveFrom": "2026-01-01T00:00:00+03:00",
+   "minimum": null,
+   "points": [
+    {
+     "lat": 37.0031,
+     "lng": 35.7028,
+     "radius": 450,
+     "startsAt": 0,
+     "endsAt": 102
+    },
+    {
+     "lat": 36.9821,
+     "lng": 35.8598,
+     "radius": 450,
+     "startsAt": 0,
+     "endsAt": 102
+    }
+   ]
+  },
+  {
+   "id": "gaziantep-sanliurfa",
+   "name": "Gaziantep–Şanlıurfa Otoyolu",
+   "kind": "section",
+   "price": null,
+   "effectiveFrom": "2026-01-01T00:00:00+03:00",
+   "minimum": null,
+   "points": [
+    {
+     "lat": 37.0554,
+     "lng": 37.5419,
+     "radius": 450,
+     "startsAt": 0,
+     "endsAt": 102
+    }
+   ]
+  },
+  {
+   "id": "cesmeli-kizkalesi",
+   "name": "Çeşmeli–Kızkalesi Otoyolu",
+   "kind": "section",
+   "price": null,
+   "effectiveFrom": "2026-10-19T00:00:00+03:00",
+   "minimum": null,
+   "points": [
+    {
+     "lat": 36.6739,
+     "lng": 34.3267,
+     "radius": 450,
+     "startsAt": 0,
+     "endsAt": 90
+    },
+    {
+     "lat": 36.526,
+     "lng": 34.1983,
+     "radius": 450,
+     "startsAt": 90,
+     "endsAt": 220
+    }
+   ]
+  }
+ ]
+}

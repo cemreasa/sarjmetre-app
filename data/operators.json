@@ -1,0 +1,229 @@
+{
+  "_aciklama": "Operatör kayıt defteri. key = sözleşmedeki operatör anahtarı (slug). scraper: resmi fiyat sayfası kazıyıcısı. Etiketler (labels/stop) regex'tir ve KATLANMIŞ metinde aranır (küçük harf, Türkçe harfler ASCII: 'Şarj'→'sarj', 'İ'→'i'); \\D \\S \\W gibi büyük harfli kaçışlar kullanmayın. ac/dc: false = operatör bu tipi sunmuyor. mode: 'first' (varsayılan) ya da 'collect' (tüm eşleşmelerden min–max). window: etiketten sonra bakılan karakter sayısı (varsayılan 160).",
+  "operators": [
+    {
+      "key": "zes", "name": "ZES", "colorHex": "#014578", "website": "https://zes.net",
+      "priceSourceUrl": "https://zes.net/tr/fiyatlandirma",
+      "note": "Fiyat lokasyona göre değişebilir.",
+      "scraper": {"enabled": true, "url": "https://zes.net/tr/fiyatlandirma",
+                  "ac": {"labels": ["\\bac\\b"]},
+                  "dc": {"labels": ["dc-1\\s*dc-2", "\\bdc\\b"]}}
+    },
+    {
+      "key": "trugo", "name": "Trugo", "colorHex": "#16BBD7", "website": "https://trugo.com.tr",
+      "priceSourceUrl": "https://trugo.com.tr/price",
+      "note": "DC fiyatı lokasyona göre aralık içinde değişir.",
+      "scraper": {"enabled": true, "url": "https://trugo.com.tr/price",
+                  "ac": {"labels": ["ac cihazlar icin"]},
+                  "dc": {"labels": ["dc cihazlar icin"]}}
+    },
+    {
+      "key": "esarj", "name": "Eşarj", "colorHex": "#3433CA", "website": "https://esarj.com",
+      "priceSourceUrl": "https://esarj.com/fiyatlandirma",
+      "scraper": {"enabled": true, "url": "https://esarj.com/fiyatlandirma",
+                  "comment": "Sayfa metni derleme ortamından doğrulanamadı (robots.txt). Genel etiketler.",
+                  "ac": {"labels": ["ac sarj", "\\bac\\b"]},
+                  "dc": {"labels": ["dc sarj", "\\bdc\\b"]}}
+    },
+    {
+      "key": "wat-mobilite", "name": "WAT Mobilite", "colorHex": "#019DE5", "website": "https://www.watmobilite.com",
+      "priceSourceUrl": "https://www.watmobilite.com/cozumler/kamusal-alanlar",
+      "note": "Fiyat lokasyona göre aralık içinde değişir.",
+      "scraper": {"enabled": true, "url": "https://www.watmobilite.com/cozumler/kamusal-alanlar",
+                  "ac": {"labels": ["ac tarife", "\\bac:"]},
+                  "dc": {"labels": ["dc tarife", "\\bdc:"]}}
+    },
+    {
+      "key": "otopriz", "name": "Otopriz", "colorHex": "#132043", "website": "https://otopriz.com.tr",
+      "priceSourceUrl": "https://otopriz.com.tr/uyelik-ve-tarifeler",
+      "scraper": {"enabled": true, "url": "https://otopriz.com.tr/uyelik-ve-tarifeler",
+                  "ac": {"labels": ["tum ac type 2 soketler", "ac sarj tarifeleri"]},
+                  "dc": {"labels": ["tum dc ccs soketler", "dc sarj tarifeleri"]}}
+    },
+    {
+      "key": "astorsarj", "name": "Astor Şarj", "colorHex": "#001D19", "website": "https://astorsarj.com.tr",
+      "priceSourceUrl": "https://astorsarj.com.tr/",
+      "scraper": {"enabled": false, "url": "https://astorsarj.com.tr/",
+                  "comment": "Fiyat alanları sayfada boş ('— AC / kWh'); güncel tarife yalnızca mobil uygulamada.",
+                  "ac": {"labels": ["\\bac\\b"]}, "dc": {"labels": ["\\bdc\\b"]}}
+    },
+    {
+      "key": "voltrun", "name": "Voltrun", "colorHex": "#0BA3FF", "website": "https://www.voltrun.com",
+      "priceSourceUrl": "https://www.voltrun.com/tr/tarifeler",
+      "scraper": {"enabled": true, "url": "https://www.voltrun.com/tr/tarifeler",
+                  "ac": {"labels": ["guncel birim fiyat\\s*ac", "\\bac\\b"]},
+                  "dc": {"labels": ["\\bdc\\b"]}}
+    },
+    {
+      "key": "en-yakit", "name": "En Yakıt", "colorHex": "#F20A00", "website": "https://www.enyakit.com.tr",
+      "priceSourceUrl": "https://www.enyakit.com.tr/ucretlendirme",
+      "note": "Ağın tamamı DC hızlı şarj.",
+      "scraper": {"enabled": true, "url": "https://www.enyakit.com.tr/ucretlendirme",
+                  "ac": false,
+                  "dc": {"labels": ["olusan agimizda", "premium sarj deneyimi"], "window": 200}}
+    },
+    {
+      "key": "ovolt", "name": "Ovolt", "colorHex": "#025499", "website": "https://ovolt.com.tr",
+      "priceSourceUrl": "https://ovolt.com.tr/tarifeler",
+      "scraper": {"enabled": true, "url": "https://ovolt.com.tr/tarifeler",
+                  "ac": {"labels": ["ac tarife"]},
+                  "dc": {"labels": ["dc tarife"]}}
+    },
+    {
+      "key": "oncharge", "name": "Oncharge", "colorHex": "#183668", "website": "https://www.oncharge.com.tr",
+      "priceSourceUrl": "https://oncharge.com.tr/fiyatlar",
+      "scraper": {"enabled": true, "url": "https://oncharge.com.tr/fiyatlar",
+                  "ac": {"labels": ["ac sarj"]},
+                  "dc": {"labels": ["dc hizli sarj"]}}
+    },
+    {
+      "key": "otojet", "name": "Otojet", "colorHex": "#8AC457", "website": "https://www.oto-jet.com.tr",
+      "priceSourceUrl": "https://www.oto-jet.com.tr/fiyatlarimiz",
+      "scraper": {"enabled": true, "url": "https://www.oto-jet.com.tr/fiyatlarimiz",
+                  "ac": {"labels": ["ac tarife"]},
+                  "dc": {"labels": ["dc tarife"]}}
+    },
+    {
+      "key": "5-sarj", "name": "5 Şarj", "colorHex": "#0E0E0E", "website": "https://5sarj.com",
+      "priceSourceUrl": "https://5sarj.com/tr/fiyatlandirma",
+      "scraper": {"enabled": false, "url": "https://5sarj.com/tr/fiyatlandirma",
+                  "comment": "Resmî sayfa fiyatların soket bazında değiştiğini söylüyor, liste vermiyor.",
+                  "ac": {"labels": ["\\bac\\b"]}, "dc": {"labels": ["\\bdc\\b"]}}
+    },
+    {
+      "key": "d-charge", "name": "D-Charge", "colorHex": "#00B300", "website": "https://dcharge.com.tr",
+      "priceSourceUrl": "https://dcharge.com.tr/tarifeler",
+      "scraper": {"enabled": true, "url": "https://dcharge.com.tr/tarifeler",
+                  "ac": {"labels": ["tum ac soketler", "ac soket tarifeleri"]},
+                  "dc": {"labels": ["tum dc soketler", "dc soket tarifeleri"]}}
+    },
+    {
+      "key": "zeplin", "name": "Zeplin", "colorHex": "#EC1B24", "website": "https://www.zeplinenerji.com",
+      "priceSourceUrl": "https://www.zeplinenerji.com/",
+      "scraper": {"enabled": true, "url": "https://www.zeplinenerji.com/",
+                  "ac": {"labels": ["ac soketler\\s*="]},
+                  "dc": {"labels": ["dc soketler\\s*="]}}
+    },
+    {
+      "key": "shell", "name": "Shell Recharge", "colorHex": "#FCCE07", "website": "https://www.shell.com.tr/suruculer/shell-recharge-turkiye.html",
+      "priceSourceUrl": "https://www.shell.com.tr/suruculer/shell-recharge-turkiye/fiyat-tarifesi.html",
+      "scraper": {"enabled": true, "url": "https://www.shell.com.tr/suruculer/shell-recharge-turkiye/fiyat-tarifesi.html",
+                  "comment": "Sayfa gövdesi derleme ortamından okunamadı (JS olabilir). Başarısız olursa manuel değer kullanılır.",
+                  "ac": {"labels": ["\\bac\\b"]},
+                  "dc": {"labels": ["\\bdc\\b"]}}
+    },
+    {
+      "key": "k-sarj", "name": "K-Şarj", "colorHex": "#0972A9", "website": null,
+      "priceSourceUrl": null
+    },
+    {
+      "key": "tuncmatik", "name": "Tunçmatik Charge", "colorHex": "#FD5201", "website": "https://tuncmatikcharge.com",
+      "priceSourceUrl": "https://tuncmatikcharge.com/fiyatlar/",
+      "scraper": {"enabled": true, "url": "https://tuncmatikcharge.com/fiyatlar/",
+                  "ac": {"labels": ["ac soket tarifesi"]},
+                  "dc": {"labels": ["dc soket tarifesi"]}}
+    },
+    {
+      "key": "otowatt", "name": "otoWATT", "colorHex": "#4D5258", "website": "https://www.otowatt.com.tr",
+      "priceSourceUrl": "https://www.otowatt.com.tr/tarifelerimiz",
+      "scraper": {"enabled": true, "url": "https://www.otowatt.com.tr/tarifelerimiz",
+                  "comment": "Standart tarife. 'AC/DC Site Şarj Tarifesi' (lokasyon bazlı indirimli) ayrı etiket; eşleşmez.",
+                  "ac": {"labels": ["ac sarj tarifesi"]},
+                  "dc": {"labels": ["dc sarj tarifesi"]}}
+    },
+    {
+      "key": "aostechnology", "name": "AOS Technology", "colorHex": "#18293B", "website": null,
+      "priceSourceUrl": null
+    },
+    {
+      "key": "beefull", "name": "Beefull", "colorHex": "#FE6B01", "website": "https://beefull.com",
+      "priceSourceUrl": "https://beefull.com/tarifeler/elektrikli-arac-tarifesi/",
+      "scraper": {"enabled": true, "url": "https://beefull.com/tarifeler/elektrikli-arac-tarifesi/",
+                  "ac": {"labels": ["ac soket tarifesi"]},
+                  "dc": {"labels": ["dc soket tarifesi"]}}
+    },
+    {
+      "key": "aksa-sarj", "name": "Aksa Şarj", "colorHex": "#0064B2", "website": "https://www.aksasarj.com.tr",
+      "priceSourceUrl": "https://www.aksasarj.com.tr/tr/ucretler",
+      "note": "Fiyat istasyona ve şarjın başladığı saate göre değişir.",
+      "scraper": {"enabled": true, "url": "https://www.aksasarj.com.tr/tr/ucretler",
+                  "ac": {"labels": ["\\bac\\b"]},
+                  "dc": {"labels": ["\\bdc\\b"]}}
+    },
+    {
+      "key": "mks-sarj", "name": "MKS Şarj", "colorHex": "#084687", "website": "https://mkssarj.com",
+      "priceSourceUrl": "https://mkssarj.com/tarife",
+      "scraper": {"enabled": true, "url": "https://mkssarj.com/tarife",
+                  "ac": {"labels": ["ac tip 2 soketler", "ac soket fiyat tarifesi"]},
+                  "dc": {"labels": ["ve ustu dc ccs", "dc soket fiyat tarifesi"]}}
+    },
+    {
+      "key": "toger", "name": "Toger", "colorHex": "#19C942", "website": "https://toger.co",
+      "priceSourceUrl": "https://toger.co/en",
+      "scraper": {"enabled": true, "url": "https://toger.co/en",
+                  "ac": {"labels": ["ac charging", "ac sarj"]},
+                  "dc": {"labels": ["dc charging", "dc sarj"]}}
+    },
+    {
+      "key": "cv-charging", "name": "CV Charging", "colorHex": "#001E32", "website": "https://cv-charging.com",
+      "priceSourceUrl": "https://cv-charging.com/tr/arac-sarj-tarifeleri",
+      "scraper": {"enabled": true, "url": "https://cv-charging.com/tr/arac-sarj-tarifeleri",
+                  "ac": {"labels": ["ac arac sarj cihazi"], "mode": "collect"},
+                  "dc": {"labels": ["dc arac sarj cihazi"], "mode": "collect"}}
+    },
+    {
+      "key": "miggo", "name": "Miggo", "colorHex": "#F7BE00", "website": "https://www.mig-go.com",
+      "priceSourceUrl": "https://www.mig-go.com/",
+      "scraper": {"enabled": true, "url": "https://www.mig-go.com/",
+                  "ac": {"labels": ["(?<!yuksek )hizli sarj etme"], "stop": "yuksek|\\bdc\\b"},
+                  "dc": {"labels": ["yuksek hizli sarj etme"]}}
+    },
+    {
+      "key": "neva-sarj", "name": "Neva Şarj", "colorHex": "#97D9BA", "website": "https://nevasarj.com",
+      "priceSourceUrl": "https://www.nevasarj.com/sayfalar/istasyonlarimiz/arac-sarj-ac-dc-kwh-fiyat-tarifeleri.html",
+      "scraper": {"enabled": true, "url": "https://www.nevasarj.com/sayfalar/istasyonlarimiz/arac-sarj-ac-dc-kwh-fiyat-tarifeleri.html",
+                  "ac": {"labels": ["kadar ac soketler"]},
+                  "dc": {"labels": ["kadar dc soketler"]}}
+    },
+    {
+      "key": "powersarj", "name": "Powerşarj", "colorHex": "#0EB1A0", "website": "https://powersarj.com",
+      "priceSourceUrl": "https://powersarj.com/fiyatlandirma/",
+      "scraper": {"enabled": true, "url": "https://powersarj.com/fiyatlandirma/",
+                  "ac": {"labels": ["ac sarj tarifesi"]},
+                  "dc": {"labels": ["dc sarj tarifesi"]}}
+    },
+    {
+      "key": "sarjon", "name": "Şarjon", "colorHex": "#105CA8", "website": "https://sarjon.com.tr",
+      "priceSourceUrl": "https://sarjon.com.tr/fiyatlar/",
+      "note": "DC fiyatı lokasyona göre değişir.",
+      "scraper": {"enabled": true, "url": "https://sarjon.com.tr/fiyatlar/",
+                  "ac": {"labels": ["\\bac\\b"]},
+                  "dc": {"labels": ["\\bdc-\\d\\b"], "mode": "collect"}}
+    },
+    {
+      "key": "e-power", "name": "Petrol Ofisi e-POwer", "colorHex": "#EE1C25", "website": "https://www.petrolofisi.com.tr/urun-ve-hizmetler/e-power",
+      "priceSourceUrl": "https://www.petrolofisi.com.tr/urun-ve-hizmetler/e-power",
+      "note": "Fiyat soket tipine göre değişebilir.",
+      "scraper": {"enabled": true, "url": "https://www.petrolofisi.com.tr/urun-ve-hizmetler/e-power",
+                  "ac": {"labels": ["ac type 2 sockets", "ac tip 2 soket"]},
+                  "dc": {"labels": ["dc type ccs sockets", "dc tip ccs soket"]}}
+    },
+    {
+      "key": "tesla", "name": "Tesla Supercharger", "colorHex": "#CA0000", "website": "https://www.tesla.com/tr_tr/supercharger",
+      "priceSourceUrl": "https://www.tesla.com/tr_TR/support/charging/supercharger/fees",
+      "note": "10,40: Tesla sahipleri · 13,00: diğer markalar (Tesla uygulamasında görünür)."
+    },
+    {"key": "i-sarj", "name": "i-Şarj", "colorHex": "#D81F25", "website": "https://www.isarj.com", "priceSourceUrl": "https://www.isarj.com/tarifeler/", "scraper": {"enabled": true, "url": "https://www.isarj.com/tarifeler/", "comment": "Genel etiketler.", "ac": {"labels": ["\\bac\\b"]}, "dc": {"labels": ["\\bdc\\b"]}, "expect": {"ac": 9.98, "dc": 13.49}}},
+    {"key": "sarjmatik", "name": "ŞarjMatik", "colorHex": "#009FE3", "website": "https://sarjmatik.com.tr", "priceSourceUrl": "https://www.sarjmatik.com.tr/ChargingPrices/", "scraper": {"enabled": true, "url": "https://www.sarjmatik.com.tr/ChargingPrices/", "comment": "Genel etiketler.", "ac": {"labels": ["\\bac\\b"]}, "dc": {"labels": ["\\bdc\\b"]}}},
+    {"key": "lumicle", "name": "Lumicle", "colorHex": "#1B723B", "website": "https://lumicle.com.tr", "priceSourceUrl": "https://lumicle.com.tr", "scraper": {"enabled": true, "url": "https://lumicle.com.tr", "comment": "Genel etiketler; gerçek sayfada henüz denenmedi. İlk okuma elle girilen değerden %15'ten fazla saparsa reddedilir.", "ac": {"labels": ["\\bac\\b"]}, "dc": {"labels": ["\\bdc\\b"]}}},
+    {"key": "tora", "name": "Tora", "colorHex": "#1A1A1A", "website": "https://torasarj.com", "priceSourceUrl": "https://torasarj.com/fiyatlar/", "scraper": {"enabled": true, "url": "https://torasarj.com/fiyatlar/", "comment": "Genel etiketler; gerçek sayfada henüz denenmedi. İlk okuma elle girilen değerden %15'ten fazla saparsa reddedilir.", "ac": {"labels": ["\\bac\\b"]}, "dc": {"labels": ["\\bdc\\b"]}}},
+    {"key": "efish", "name": "efish", "colorHex": "#2DDD9D", "website": "https://www.efish.com.tr", "priceSourceUrl": "https://www.efish.com.tr/tr/fiyatlandirma/", "scraper": {"enabled": true, "url": "https://www.efish.com.tr/tr/fiyatlandirma/", "comment": "Genel etiketler; gerçek sayfada henüz denenmedi. İlk okuma elle girilen değerden %15'ten fazla saparsa reddedilir.", "ac": {"labels": ["\\bac\\b"]}, "dc": {"labels": ["\\bdc\\b"]}}},
+    {"key": "adze", "name": "ADZE", "colorHex": "#85D38A", "website": "https://www.adze.com", "priceSourceUrl": "https://www.adze.com/tr/fiyat-tarifesi", "scraper": {"enabled": true, "url": "https://www.adze.com/tr/fiyat-tarifesi", "comment": "Genel etiketler; gerçek sayfada henüz denenmedi. İlk okuma elle girilen değerden %15'ten fazla saparsa reddedilir.", "ac": {"labels": ["\\bac\\b"]}, "dc": {"labels": ["\\bdc\\b"]}}},
+    {"key": "varr", "name": "Varr", "colorHex": "#00FF01", "website": "https://www.varr.com.tr", "priceSourceUrl": "https://www.varr.com.tr", "scraper": {"enabled": true, "url": "https://varr.com.tr/", "comment": "Genel etiketler.", "ac": {"labels": ["\\bac\\b"]}, "dc": {"labels": ["\\bdc\\b"]}, "expect": {"ac": 9.9, "dc": 14.4}}},
+    {"key": "volti", "name": "Volti", "colorHex": "#00ADBB"},
+    {"key": "gioev", "name": "GIO EV", "colorHex": "#9BFCB5", "website": "https://gioev.com", "priceSourceUrl": "https://gioev.com/fiyatlandirma"},
+    {"key": "rst-chargepoint", "name": "RST ChargePoint", "colorHex": "#5CC976", "website": "https://rstchargepoint.com", "priceSourceUrl": "https://rstchargepoint.com/", "scraper": {"enabled": true, "url": "https://rstchargepoint.com/", "comment": "Genel etiketler.", "ac": {"labels": ["\\bac\\b"]}, "dc": {"labels": ["\\bdc\\b"]}}},
+    {"key": "elaris", "name": "Elaris", "colorHex": "#B80C39", "website": "https://elaris.com.tr", "priceSourceUrl": "https://elaris.com.tr/elaris-tarife/"},
+    {"key": "evbee", "name": "Evbee", "colorHex": "#BF4069"}
+  ]
+}

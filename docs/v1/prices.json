@@ -1,0 +1,803 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-24T14:21:45+03:00",
+  "currency": "TRY",
+  "vatIncluded": true,
+  "operators": [
+    {
+      "key": "adze",
+      "name": "ADZE",
+      "colorHex": "#85D38A",
+      "website": "https://www.adze.com",
+      "ac": {
+        "price": 9.4,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 13.4,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://www.adze.com/tr/fiyat-tarifesi",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "stale": false,
+      "note": null
+    },
+    {
+      "key": "aksa-sarj",
+      "name": "Aksa Şarj",
+      "colorHex": "#0064B2",
+      "website": "https://www.aksasarj.com.tr",
+      "ac": {
+        "price": 9.9,
+        "maxPrice": 10.9,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 11.99,
+        "maxPrice": 13.99,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://www.aksasarj.com.tr/tr/ucretler",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T14:00:00+03:00",
+      "stale": false,
+      "note": "Fiyat istasyona ve şarjın başladığı saate göre değişir."
+    },
+    {
+      "key": "astorsarj",
+      "name": "Astor Şarj",
+      "colorHex": "#001D19",
+      "website": "https://astorsarj.com.tr",
+      "ac": {
+        "price": 8.99,
+        "maxPrice": null,
+        "previousPrice": 9.89,
+        "changedAt": "2026-11-06T00:00:00+03:00"
+      },
+      "dc": {
+        "price": 10.9,
+        "maxPrice": null,
+        "previousPrice": 13.99,
+        "changedAt": "2026-11-06T00:00:00+03:00"
+      },
+      "sourceUrl": "https://astorsarj.com.tr/",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T14:00:00+03:00",
+      "stale": false,
+      "note": null
+    },
+    {
+      "key": "beefull",
+      "name": "Beefull",
+      "colorHex": "#FE6B01",
+      "website": "https://beefull.com",
+      "ac": {
+        "price": 9.9,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 13.99,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://beefull.com/tarifeler/elektrikli-arac-tarifesi/",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "stale": false,
+      "note": null
+    },
+    {
+      "key": "cv-charging",
+      "name": "CV Charging",
+      "colorHex": "#001E32",
+      "website": "https://cv-charging.com",
+      "ac": {
+        "price": 9.99,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 13.49,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://cv-charging.com/tr/arac-sarj-tarifeleri",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "stale": false,
+      "note": null
+    },
+    {
+      "key": "d-charge",
+      "name": "D-Charge",
+      "colorHex": "#00B300",
+      "website": "https://dcharge.com.tr",
+      "ac": {
+        "price": 10.9,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 14.9,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://dcharge.com.tr/tarifeler",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "stale": false,
+      "note": "Fiyat lokasyon ve sokete göre değişebilir."
+    },
+    {
+      "key": "efish",
+      "name": "efish",
+      "colorHex": "#2DDD9D",
+      "website": "https://www.efish.com.tr",
+      "ac": {
+        "price": 10.99,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 15.99,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://www.efish.com.tr/tr/fiyatlandirma/",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "stale": false,
+      "note": null
+    },
+    {
+      "key": "elaris",
+      "name": "Elaris",
+      "colorHex": "#B80C39",
+      "website": "https://elaris.com.tr",
+      "ac": {
+        "price": 9.49,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 10.0,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://elaris.com.tr/elaris-tarife/",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "stale": false,
+      "note": null
+    },
+    {
+      "key": "en-yakit",
+      "name": "En Yakıt",
+      "colorHex": "#F20A00",
+      "website": "https://www.enyakit.com.tr",
+      "ac": null,
+      "dc": {
+        "price": 14.9,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://www.enyakit.com.tr/ucretlendirme",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "stale": false,
+      "note": "Ağın tamamı DC hızlı şarj."
+    },
+    {
+      "key": "esarj",
+      "name": "Eşarj",
+      "colorHex": "#3433CA",
+      "website": "https://esarj.com",
+      "ac": {
+        "price": 9.9,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 9.9,
+        "maxPrice": 14.9,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://www.donanimhaber.com/elektrik-arac-sarj-istasyonlari-fiyat-listesi--191391",
+      "sourceType": "secondary",
+      "checkedAt": "2026-12-24T13:40:00+03:00",
+      "stale": false,
+      "note": "DC fiyatı istasyona göre değişir."
+    },
+    {
+      "key": "gioev",
+      "name": "GIO EV",
+      "colorHex": "#9BFCB5",
+      "website": "https://gioev.com",
+      "ac": {
+        "price": 9.99,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 13.73,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://gioev.com/fiyatlandirma",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "stale": false,
+      "note": "Kampanyalı bazı istasyonlarda DC 11,99, AC 7,99 TL."
+    },
+    {
+      "key": "lumicle",
+      "name": "Lumicle",
+      "colorHex": "#1B723B",
+      "website": "https://lumicle.com.tr",
+      "ac": {
+        "price": 9.99,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 13.49,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://lumicle.com.tr/",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "stale": false,
+      "note": null
+    },
+    {
+      "key": "miggo",
+      "name": "Miggo",
+      "colorHex": "#F7BE00",
+      "website": "https://www.mig-go.com",
+      "ac": {
+        "price": 9.5,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 12.5,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://www.mig-go.com/",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "stale": false,
+      "note": null
+    },
+    {
+      "key": "mks-sarj",
+      "name": "MKS Şarj",
+      "colorHex": "#084687",
+      "website": "https://mkssarj.com",
+      "ac": {
+        "price": 9.49,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 13.99,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://mkssarj.com/tarife",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "stale": false,
+      "note": null
+    },
+    {
+      "key": "neva-sarj",
+      "name": "Neva Şarj",
+      "colorHex": "#97D9BA",
+      "website": "https://nevasarj.com",
+      "ac": {
+        "price": 9.9,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 13.9,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://www.nevasarj.com/sayfalar/istasyonlarimiz/arac-sarj-ac-dc-kwh-fiyat-tarifeleri.html",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "stale": false,
+      "note": null
+    },
+    {
+      "key": "oncharge",
+      "name": "Oncharge",
+      "colorHex": "#183668",
+      "website": "https://www.oncharge.com.tr",
+      "ac": {
+        "price": 9.99,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 13.5,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://oncharge.com.tr/fiyatlar",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T14:00:00+03:00",
+      "stale": false,
+      "note": "Lokasyon veya sokete göre değişebilir."
+    },
+    {
+      "key": "otojet",
+      "name": "Otojet",
+      "colorHex": "#8AC457",
+      "website": "https://www.oto-jet.com.tr",
+      "ac": {
+        "price": 10.99,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 15.49,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://www.oto-jet.com.tr/fiyatlarimiz",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "stale": false,
+      "note": null
+    },
+    {
+      "key": "otopriz",
+      "name": "Otopriz",
+      "colorHex": "#132043",
+      "website": "https://otopriz.com.tr",
+      "ac": {
+        "price": 7.92,
+        "maxPrice": 9.9,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 9.73,
+        "maxPrice": 13.9,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://otopriz.com.tr/uyelik-ve-tarifeler",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "stale": false,
+      "note": "Alt uç lokasyon bazlı indirimli fiyattır."
+    },
+    {
+      "key": "otowatt",
+      "name": "otoWATT",
+      "colorHex": "#4D5258",
+      "website": "https://www.otowatt.com.tr",
+      "ac": {
+        "price": 10.99,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 13.99,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://www.otowatt.com.tr/tarifelerimiz",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "stale": false,
+      "note": "Bazı lokasyonlarda indirimli: AC 9,49 / DC 10,99 TL."
+    },
+    {
+      "key": "ovolt",
+      "name": "Ovolt",
+      "colorHex": "#025499",
+      "website": "https://ovolt.com.tr",
+      "ac": {
+        "price": 9.99,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 10.49,
+        "maxPrice": 14.49,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://ovolt.com.tr/tarifeler",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "stale": false,
+      "note": "DC fiyatı istasyona göre değişir."
+    },
+    {
+      "key": "e-power",
+      "name": "Petrol Ofisi e-POwer",
+      "colorHex": "#EE1C25",
+      "website": "https://www.petrolofisi.com.tr/urun-ve-hizmetler/e-power",
+      "ac": {
+        "price": 8.99,
+        "maxPrice": null,
+        "previousPrice": 8.49,
+        "changedAt": "2026-09-21T00:00:00+03:00"
+      },
+      "dc": {
+        "price": 11.99,
+        "maxPrice": null,
+        "previousPrice": 10.99,
+        "changedAt": "2026-09-21T00:00:00+03:00"
+      },
+      "sourceUrl": "https://www.petrolofisi.com.tr/urun-ve-hizmetler/e-power",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T13:40:00+03:00",
+      "stale": false,
+      "note": "Fiyat soket tipine göre değişebilir."
+    },
+    {
+      "key": "powersarj",
+      "name": "Powerşarj",
+      "colorHex": "#0EB1A0",
+      "website": "https://powersarj.com",
+      "ac": {
+        "price": 9.9,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 10.9,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://powersarj.com/fiyatlandirma/",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T13:40:00+03:00",
+      "stale": false,
+      "note": null
+    },
+    {
+      "key": "rst-chargepoint",
+      "name": "RST ChargePoint",
+      "colorHex": "#5CC976",
+      "website": "https://rstchargepoint.com",
+      "ac": {
+        "price": 5.9,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 13.99,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://rstchargepoint.com/",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "stale": false,
+      "note": null
+    },
+    {
+      "key": "sarjmatik",
+      "name": "ŞarjMatik",
+      "colorHex": "#009FE3",
+      "website": "https://sarjmatik.com.tr",
+      "ac": {
+        "price": 9.99,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 12.5,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://www.sarjmatik.com.tr/ChargingPrices/",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "stale": false,
+      "note": null
+    },
+    {
+      "key": "sarjon",
+      "name": "Şarjon",
+      "colorHex": "#105CA8",
+      "website": "https://sarjon.com.tr",
+      "ac": {
+        "price": 10.99,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 11.99,
+        "maxPrice": 13.99,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://sarjon.com.tr/fiyatlar/",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "stale": false,
+      "note": "DC fiyatı lokasyona göre değişir."
+    },
+    {
+      "key": "tesla",
+      "name": "Tesla Supercharger",
+      "colorHex": "#CA0000",
+      "website": "https://www.tesla.com/tr_tr/supercharger",
+      "ac": null,
+      "dc": {
+        "price": 10.4,
+        "maxPrice": 13.0,
+        "previousPrice": 12.3,
+        "changedAt": "2026-07-03T00:00:00+03:00"
+      },
+      "sourceUrl": "https://www.cnbce.com/otomotiv/tesla-turkiyede-supercharger-fiyatlarina-zam-yapti-h32781",
+      "sourceType": "secondary",
+      "checkedAt": "2026-12-19T00:00:00+03:00",
+      "stale": false,
+      "note": "10,40: Tesla sahipleri · 13,00: diğer markalar."
+    },
+    {
+      "key": "toger",
+      "name": "Toger",
+      "colorHex": "#19C942",
+      "website": "https://toger.co",
+      "ac": {
+        "price": 9.9,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 13.39,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://toger.co/en",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T13:40:00+03:00",
+      "stale": false,
+      "note": null
+    },
+    {
+      "key": "tora",
+      "name": "Tora",
+      "colorHex": "#1A1A1A",
+      "website": "https://torasarj.com",
+      "ac": {
+        "price": 9.99,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 13.49,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://torasarj.com/fiyatlar/",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "stale": false,
+      "note": null
+    },
+    {
+      "key": "trugo",
+      "name": "Trugo",
+      "colorHex": "#16BBD7",
+      "website": "https://trugo.com.tr",
+      "ac": {
+        "price": 9.95,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 12.0,
+        "maxPrice": 14.98,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://trugo.com.tr/price",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T13:40:00+03:00",
+      "stale": false,
+      "note": "DC fiyatı lokasyona göre aralık içinde değişir."
+    },
+    {
+      "key": "tuncmatik",
+      "name": "Tunçmatik Charge",
+      "colorHex": "#FD5201",
+      "website": "https://tuncmatikcharge.com",
+      "ac": {
+        "price": 10.99,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 15.49,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://tuncmatikcharge.com/fiyatlar/",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "stale": false,
+      "note": null
+    },
+    {
+      "key": "varr",
+      "name": "Varr",
+      "colorHex": "#00FF01",
+      "website": "https://www.varr.com.tr",
+      "ac": {
+        "price": 9.9,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 14.9,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://varr.com.tr/ac-hizli-sarj-10",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "stale": false,
+      "note": "DC fiyatı doğrulanamadı; Varr uygulamasından bakın."
+    },
+    {
+      "key": "voltrun",
+      "name": "Voltrun",
+      "colorHex": "#0BA3FF",
+      "website": "https://www.voltrun.com",
+      "ac": {
+        "price": 9.9,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 12.9,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://www.voltrun.com/tr/tarifeler",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "stale": false,
+      "note": "AC fiyatı ünite gücüne/tesise göre değişebilir."
+    },
+    {
+      "key": "wat-mobilite",
+      "name": "WAT Mobilite",
+      "colorHex": "#019DE5",
+      "website": "https://www.watmobilite.com",
+      "ac": {
+        "price": 9.99,
+        "maxPrice": 10.99,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 11.99,
+        "maxPrice": 14.49,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://www.watmobilite.com/cozumler/kamusal-alanlar",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "stale": false,
+      "note": "Fiyat lokasyona göre aralık içinde değişir."
+    },
+    {
+      "key": "zeplin",
+      "name": "Zeplin",
+      "colorHex": "#EC1B24",
+      "website": "https://www.zeplinenerji.com",
+      "ac": {
+        "price": 9.5,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 12.0,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://www.zeplinenerji.com/",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "stale": false,
+      "note": null
+    },
+    {
+      "key": "zes",
+      "name": "ZES",
+      "colorHex": "#014578",
+      "website": "https://zes.net",
+      "ac": {
+        "price": 10.99,
+        "maxPrice": null,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "dc": {
+        "price": 12.99,
+        "maxPrice": 16.49,
+        "previousPrice": null,
+        "changedAt": null
+      },
+      "sourceUrl": "https://zes.net/tr/fiyatlandirma",
+      "sourceType": "manual",
+      "checkedAt": "2026-12-19T01:40:00+03:00",
+      "stale": false,
+      "note": "Fiyat lokasyona göre değişebilir."
+    }
+  ]
+}

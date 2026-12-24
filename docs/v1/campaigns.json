@@ -1,0 +1,198 @@
+{
+ "schemaVersion": 1,
+ "updatedAt": "2026-12-24T11:00:00+03:00",
+ "campaigns": [
+  {
+   "id": "otopriz-ayin-son-gunu",
+   "title": "Ayın son günü DC şarjda %30",
+   "summary": "Her ayın son günü bütün gün hızlı şarjda %30 indirim.",
+   "kind": "operator",
+   "provider": "Otopriz",
+   "operatorKeys": [
+    "otopriz"
+   ],
+   "chargeTypes": [
+    "dc"
+   ],
+   "startsAt": "2026-01-01T00:00:00+03:00",
+   "endsAt": null,
+   "recurrence": "monthlyLastDay",
+   "conditions": [
+    "Yalnızca DC istasyonlarda",
+    "Ayın son günü 00.00–23.59",
+    "Kod ya da katılım gerekmez, indirim kendiliğinden uygulanır",
+    "Başka kampanyayla birleşmez"
+   ],
+   "sourceName": "Otopriz",
+   "sourceUrl": "https://otopriz.com.tr/kampanyalar/otopriz-gunu-kampanyasi/kampanya-detaylari",
+   "sourceKind": "official",
+   "checkedAt": "2026-12-24T11:00:00+03:00"
+  },
+  {
+   "id": "zes-tav-passport-2026",
+   "title": "TAV Passport sahiplerine %15",
+   "summary": "ZES istasyonlarında ayda bir şarja %15 indirim.",
+   "kind": "operator",
+   "provider": "ZES",
+   "operatorKeys": [
+    "zes"
+   ],
+   "chargeTypes": [],
+   "startsAt": "2026-05-05T00:00:00+03:00",
+   "endsAt": "2026-12-31T23:59:59+03:00",
+   "recurrence": null,
+   "conditions": [
+    "TAV Passport müşterisi olmak gerekir",
+    "Bireysel üyelikte, ayda bir şarjda geçerli",
+    "Solarşarj istasyonları dahil değil",
+    "İndirim kodu bir kez uygulamaya tanımlanır"
+   ],
+   "sourceName": "ZES",
+   "sourceUrl": "https://zes.net/tr/kampanyalar/tavkampanyasi",
+   "sourceKind": "official",
+   "checkedAt": "2026-12-24T11:00:00+03:00"
+  },
+  {
+   "id": "trugo-togg-2026-12",
+   "title": "Togg kullanıcılarına DC şarjda %20",
+   "summary": "Autocharge özelliği açık Trugo hızlı şarj cihazlarında %20 indirim.",
+   "kind": "operator",
+   "provider": "Trugo",
+   "operatorKeys": [
+    "trugo"
+   ],
+   "chargeTypes": [
+    "dc"
+   ],
+   "startsAt": "2026-12-01T00:00:00+03:00",
+   "endsAt": "2026-12-31T23:59:59+03:00",
+   "recurrence": null,
+   "conditions": [
+    "Togg kullanıcılarına özel",
+    "Autocharge özelliği etkin DC cihazlarda",
+    "Autocharge, uygulama, kart ve filo ödemelerinde geçerli",
+    "Kupon ve başka indirimlerle birleşmez"
+   ],
+   "sourceName": "Enerji Ekonomisi",
+   "sourceUrl": "https://www.enerjiekonomisi.com/sarjsa-indirim-kampanyasi-yuzde-20/45328",
+   "sourceKind": "news",
+   "checkedAt": "2026-12-24T11:00:00+03:00"
+  },
+  {
+   "id": "voltrun-evim-isyerim-2026",
+   "title": "Seçtiğiniz iki istasyonda indirim",
+   "summary": "“Evim” ve “İşyerim” olarak seçtiğiniz istasyonlarda AC %15, DC %5 indirim.",
+   "kind": "operator",
+   "provider": "Voltrun",
+   "operatorKeys": [
+    "voltrun"
+   ],
+   "chargeTypes": [],
+   "startsAt": "2026-03-03T00:00:00+03:00",
+   "endsAt": "2026-12-31T23:59:59+03:00",
+   "recurrence": null,
+   "conditions": [
+    "Voltrun üyesi olmak gerekir",
+    "İki istasyon seçilebilir",
+    "Uygulamada Puanlarım & İndirimlerim bölümünden tanımlanır",
+    "Bitiş tarihi ikincil kaynaktan; kaynakta kontrol edin"
+   ],
+   "sourceName": "Voltrun",
+   "sourceUrl": "https://www.voltrun.com/2026/03/02/evim-isyerim-indirimi-kampanyamiz-yenilendi/",
+   "sourceKind": "official",
+   "checkedAt": "2026-12-24T11:00:00+03:00"
+  },
+  {
+   "id": "vakifbank-2026-12",
+   "title": "VakıfBank kartlarına %20 ekstre indirimi",
+   "summary": "Seçili şarj ağlarında ayda en çok 300 TL.",
+   "kind": "card",
+   "provider": "VakıfBank",
+   "operatorKeys": [
+    "trugo",
+    "zes",
+    "voltrun",
+    "en-yakit",
+    "mycharge",
+    "ctg-elektrik"
+   ],
+   "chargeTypes": [],
+   "startsAt": "2026-12-01T00:00:00+03:00",
+   "endsAt": "2026-12-31T23:59:59+03:00",
+   "recurrence": null,
+   "conditions": [
+    "Bireysel kredi kartı",
+    "VakıfBank Mobil’de Kartınla Kazan bölümünden katılın",
+    "5.000 TL ve üzeri işlemler, ticari kartlar ve mobil temassız ödeme dahil değil"
+   ],
+   "sourceName": "Ekonomi Politikası",
+   "sourceUrl": "https://ekonomipolitikasi.com.tr/elektrikli-sarj-istasyonlarinda-yuzde-20-indirim-firsati/",
+   "sourceKind": "news",
+   "checkedAt": "2026-12-24T11:00:00+03:00"
+  },
+  {
+   "id": "qnb-2026-12",
+   "title": "QNB kartlarına 500 TL’ye varan ParaPuan",
+   "summary": "Her 750 TL ve üzeri şarja 50 TL ParaPuan.",
+   "kind": "card",
+   "provider": "QNB",
+   "operatorKeys": [],
+   "chargeTypes": [],
+   "startsAt": "2026-12-01T00:00:00+03:00",
+   "endsAt": "2026-12-31T23:59:59+03:00",
+   "recurrence": null,
+   "conditions": [
+    "Bireysel kredi kartı; Miles&Smiles ve ticari kartlar dahil değil",
+    "Harcamadan önce QNB Mobil’den ya da 2273’e SARJ yazarak katılın",
+    "Aynı gün aynı işyerinde yalnızca ilk işlem sayılır",
+    "ParaPuan 31 Ocak 2027’ye kadar kullanılır"
+   ],
+   "sourceName": "Ekonomi Politikası",
+   "sourceUrl": "https://ekonomipolitikasi.com.tr/elektrikli-arac-sarj-istasyonlarinda-500-tl-parapuan/",
+   "sourceKind": "news",
+   "checkedAt": "2026-12-24T11:00:00+03:00"
+  },
+  {
+   "id": "halkbank-paraf-2026-12",
+   "title": "Paraf kartlara 450 TL’ye varan ParafPara",
+   "summary": "Tek seferde 350 TL ve üzeri şarja 75 TL ParafPara.",
+   "kind": "card",
+   "provider": "Halkbank Paraf",
+   "operatorKeys": [],
+   "chargeTypes": [],
+   "startsAt": "2026-12-01T00:00:00+03:00",
+   "endsAt": "2026-12-31T23:59:59+03:00",
+   "recurrence": null,
+   "conditions": [
+    "Harcamadan önce Paraf Mobil ya da Halkbank Mobil’den katılın",
+    "Aynı gün aynı işyerinde yalnızca ilk işlem sayılır",
+    "Paraf Genç, banka kartları ve ticari kartlar dahil değil"
+   ],
+   "sourceName": "Haber Dijital",
+   "sourceUrl": "https://haberdijital.com.tr/halkbanktan-elektrikli-arac-sarjina-450-tl-parafpara/",
+   "sourceKind": "news",
+   "checkedAt": "2026-12-24T11:00:00+03:00"
+  },
+  {
+   "id": "ziraat-katilim-2026-12",
+   "title": "Ziraat Katılım kartlarına %20 Bankkart Lira",
+   "summary": "Şarj harcamalarında toplam 750 TL’ye kadar.",
+   "kind": "card",
+   "provider": "Ziraat Katılım",
+   "operatorKeys": [],
+   "chargeTypes": [],
+   "startsAt": "2026-12-08T00:00:00+03:00",
+   "endsAt": "2027-01-07T23:59:59+03:00",
+   "recurrence": null,
+   "conditions": [
+    "Yalnızca Ziraat Katılım bireysel Bankkart kredi kartı",
+    "Harcamadan önce Ziraat Katılım Mobil ya da internet şubesinden katılın",
+    "Başka kampanyayla birleşmez"
+   ],
+   "sourceName": "Ekonomi Politikası",
+   "sourceUrl": "https://ekonomipolitikasi.com.tr/elektrikli-arac-sarj-istasyonlarinda-750-tl-bankkart-lira-2/",
+   "sourceKind": "news",
+   "checkedAt": "2026-12-24T11:00:00+03:00"
+  }
+ ]
+}

@@ -1,0 +1,368 @@
+{
+  "_aciklama": "Elle girilen / doğrulanan fiyatlar (TL/kWh, KDV dahil tüketici fiyatı). Telefondan GitHub web arayüzüyle düzenlenebilir. Alanlar: ac, acMax, dc, dcMax (sayı ya da null; aralık yoksa *Max null), checkedAt (YYYY-MM-DD ya da ISO 8601), sourceUrl (zorunlu), note (uygulamada görünür, kısa), sourceNote (yalnızca bakımcı için), override (true ise kazıyıcı sonucunu ezer). Kazıyıcısı çalışan operatörlerde resmi okuma, bu değerden daha yeniyse onu geçer. Fiyat uydurmayın: emin değilseniz operatörü listeye eklemeyin.",
+  "operators": {
+    "zes": {
+      "ac": 10.99,
+      "acMax": null,
+      "dc": 12.99,
+      "dcMax": 16.49,
+      "checkedAt": "2026-12-19T01:40:00+03:00",
+      "sourceUrl": "https://zes.net/tr/fiyatlandirma",
+      "note": "Fiyat lokasyona göre değişebilir.",
+      "sourceNote": "Resmî sayfa 19.12.2026'da okundu: AC 10,99 ₺/kWh; DC-1/DC-2 12,99–16,49 ₺/kWh. KDV ibaresi sayfada yok (tüketici fiyatı)."
+    },
+    "trugo": {
+      "ac": 9.95,
+      "acMax": null,
+      "dc": 12.0,
+      "dcMax": 14.98,
+      "checkedAt": "2026-12-24T13:40:00+03:00",
+      "sourceUrl": "https://trugo.com.tr/price",
+      "note": "DC fiyatı lokasyona göre aralık içinde değişir.",
+      "sourceNote": "Resmî sayfa 24.12.2026'da tarayıcıda canlı okundu. Resmî sayfa (18.12.2026 tarihli kopya): AC 9,95 TL; DC 12,00–14,98 TL (1 kWh ücreti)."
+    },
+    "esarj": {
+      "ac": 9.9,
+      "acMax": null,
+      "dc": 9.9,
+      "dcMax": 14.9,
+      "checkedAt": "2026-12-24T13:40:00+03:00",
+      "sourceUrl": "https://www.donanimhaber.com/elektrik-arac-sarj-istasyonlari-fiyat-listesi--191391",
+      "note": "DC fiyatı istasyona göre değişir.",
+      "sourceNote": "HABER (güncelleme 21.09.2026; 24.12.2026'da bakıldı): AC 9,90; DC 9,90–14,90. Resmî sayfa robots.txt nedeniyle okunmuyor.",
+      "secondary": true
+    },
+    "wat-mobilite": {
+      "ac": 9.99,
+      "acMax": 10.99,
+      "dc": 11.99,
+      "dcMax": 14.49,
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceUrl": "https://www.watmobilite.com/cozumler/kamusal-alanlar",
+      "note": "Fiyat lokasyona göre aralık içinde değişir.",
+      "sourceNote": "Resmî sayfa (17.12.2026 tarihli kopya), 'Güncel Fiyat ve Tarifeler': AC 9,99–10,99; DC 11,99–14,49 ₺/kWh; 8 Ekim 2026'dan itibaren geçerli."
+    },
+    "otopriz": {
+      "ac": 7.92,
+      "acMax": 9.9,
+      "dc": 9.73,
+      "dcMax": 13.9,
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceUrl": "https://otopriz.com.tr/uyelik-ve-tarifeler",
+      "note": "Alt uç lokasyon bazlı indirimli fiyattır.",
+      "sourceNote": "Resmî sayfa 19.12.2026: AC (Type 2) 7,92–9,90; DC (CCS) 9,73–13,90 TL/kWh, KDV dahil, 20.01.2026'dan itibaren."
+    },
+    "voltrun": {
+      "ac": 9.9,
+      "acMax": null,
+      "dc": 12.9,
+      "dcMax": null,
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceUrl": "https://www.voltrun.com/tr/tarifeler",
+      "note": "AC fiyatı ünite gücüne/tesise göre değişebilir.",
+      "sourceNote": "Resmî sayfa 24.12.2026: AC 9.90, DC 12.90 TL/kWh, KDV dahil, 14.01.2026'dan itibaren (voltrun.com/voltrun-uyelik-tarife de aynı). Bazı haber siteleri 10,90/13,90 yazıyor; resmî sayfa esas alındı."
+    },
+    "en-yakit": {
+      "ac": null,
+      "acMax": null,
+      "dc": 14.9,
+      "dcMax": null,
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceUrl": "https://www.enyakit.com.tr/ucretlendirme",
+      "note": "Ağın tamamı DC hızlı şarj.",
+      "sourceNote": "Resmî sayfa 19.12.2026: standart 14,90 TL/kWh (ağın tamamı DC). Sayfadaki 10,90 TL '20–30 Kasım' kampanyası süresi dolmuş, kullanılmadı."
+    },
+    "ovolt": {
+      "ac": 9.99,
+      "acMax": null,
+      "dc": 10.49,
+      "dcMax": 14.49,
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceUrl": "https://ovolt.com.tr/tarifeler",
+      "note": "DC fiyatı istasyona göre değişir.",
+      "sourceNote": "Resmî sayfa 19.12.2026: AC Tarife 9,99; DC Tarife 10,49–14,49 (TL/kWh)."
+    },
+    "oncharge": {
+      "ac": 9.99,
+      "acMax": null,
+      "dc": 13.5,
+      "dcMax": null,
+      "checkedAt": "2026-12-24T14:00:00+03:00",
+      "sourceUrl": "https://oncharge.com.tr/fiyatlar",
+      "note": "Lokasyon veya sokete göre değişebilir.",
+      "sourceNote": "Resmî sayfa 24.12.2026'da tarayıcıda canlı okundu. Resmî sayfa 19.12.2026: AC şarj 9,99; DC hızlı şarj 13,50 TL/kWh, KDV dahil, 30 Ekim 2026'dan beri."
+    },
+    "otojet": {
+      "ac": 10.99,
+      "acMax": null,
+      "dc": 15.49,
+      "dcMax": null,
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceUrl": "https://www.oto-jet.com.tr/fiyatlarimiz",
+      "note": null,
+      "sourceNote": "Resmî sayfa 19.12.2026: AC Tarife ₺10.99/kWh, DC Tarife ₺15.49/kWh (KDV Dahil)."
+    },
+    "d-charge": {
+      "ac": 10.9,
+      "acMax": null,
+      "dc": 14.9,
+      "dcMax": null,
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceUrl": "https://dcharge.com.tr/tarifeler",
+      "note": "Fiyat lokasyon ve sokete göre değişebilir.",
+      "sourceNote": "Resmî sayfa 19.12.2026: Tüm AC Soketler 10,90; Tüm DC Soketler 14,90 TL/kWh, KDV dahil."
+    },
+    "zeplin": {
+      "ac": 9.5,
+      "acMax": null,
+      "dc": 12.0,
+      "dcMax": null,
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceUrl": "https://www.zeplinenerji.com/",
+      "note": null,
+      "sourceNote": "Resmî site 'Tarifelerimiz' 19.12.2026: AC Soketler = 9,50 TL/KWh; DC Soketler = 12,00 TL/KWh. KDV ibaresi yok."
+    },
+    "shell": {
+      "ac": 11.99,
+      "acMax": null,
+      "dc": 12.99,
+      "dcMax": 15.99,
+      "checkedAt": "2026-09-21",
+      "sourceUrl": "https://www.donanimhaber.com/elektrik-arac-sarj-istasyonlari-fiyat-listesi--191391",
+      "note": "Fiyat ünitenin gücüne göre değişir.",
+      "sourceNote": "HABER (güncelleme 21.09.2026): AC 11,99; DC 12,99–15,99. Eski olduğu için yayımlanmaz.",
+      "secondary": true
+    },
+    "tuncmatik": {
+      "ac": 10.99,
+      "acMax": null,
+      "dc": 15.49,
+      "dcMax": null,
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceUrl": "https://tuncmatikcharge.com/fiyatlar/",
+      "note": null,
+      "sourceNote": "Resmî sayfa 19.12.2026 'Güncel Fiyatlar': AC Soket Tarifesi 10,99 ₺; DC Soket Tarifesi 15,49 ₺ (kWh başına)."
+    },
+    "otowatt": {
+      "ac": 10.99,
+      "acMax": null,
+      "dc": 13.99,
+      "dcMax": null,
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceUrl": "https://www.otowatt.com.tr/tarifelerimiz",
+      "note": "Bazı lokasyonlarda indirimli: AC 9,49 / DC 10,99 TL.",
+      "sourceNote": "Resmî sayfa (18.12.2026 kopyası): AC Şarj Tarifesi 10,99; DC Şarj Tarifesi 13,99 ₺/kWh. 'Site' tarifeleri (lokasyon bazlı indirimli) AC 9,49 / DC 10,99. 25 Kas–24 Ara %25 kampanya geçici olduğu için kullanılmadı."
+    },
+    "beefull": {
+      "ac": 9.9,
+      "acMax": null,
+      "dc": 13.99,
+      "dcMax": null,
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceUrl": "https://beefull.com/tarifeler/elektrikli-arac-tarifesi/",
+      "note": null,
+      "sourceNote": "Resmî sayfa 19.12.2026: AC SOKET TARİFESİ 9,90; DC SOKET TARİFESİ 13,99 TL/kWh, KDV dahil."
+    },
+    "aksa-sarj": {
+      "ac": 9.9,
+      "acMax": 10.9,
+      "dc": 11.99,
+      "dcMax": 13.99,
+      "checkedAt": "2026-12-24T14:00:00+03:00",
+      "sourceUrl": "https://www.aksasarj.com.tr/tr/ucretler",
+      "note": "Fiyat istasyona ve şarjın başladığı saate göre değişir.",
+      "sourceNote": "Resmî sayfa 24.12.2026'da tarayıcıda canlı okundu. Resmî sayfa 19.12.2026: AC 9,90–10,90; DC 11,99–13,99 TL/kWh, KDV dahil, 7 Ağustos 2026'dan itibaren. (Sayfanın meta açıklamasındaki 8,99–10,99 eski; gövde esas alındı.)"
+    },
+    "mks-sarj": {
+      "ac": 9.49,
+      "acMax": null,
+      "dc": 13.99,
+      "dcMax": null,
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceUrl": "https://mkssarj.com/tarife",
+      "note": null,
+      "sourceNote": "Resmî sayfa 19.12.2026: AC Tip 2 9,49; 50 kW ve üstü DC CCS 13,99 TL/kWh; 11.04.2026'dan itibaren."
+    },
+    "toger": {
+      "ac": 9.9,
+      "acMax": null,
+      "dc": 13.39,
+      "dcMax": null,
+      "checkedAt": "2026-12-24T13:40:00+03:00",
+      "sourceUrl": "https://toger.co/en",
+      "note": null,
+      "sourceNote": "Resmî sayfa 24.12.2026'da tarayıcıda canlı okundu. Resmî site 19.12.2026: AC charging ₺9.90/kWh, DC charging ₺13.39/kWh, VAT included."
+    },
+    "cv-charging": {
+      "ac": 9.99,
+      "acMax": null,
+      "dc": 13.49,
+      "dcMax": null,
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceUrl": "https://cv-charging.com/tr/arac-sarj-tarifeleri",
+      "note": null,
+      "sourceNote": "Resmî sayfa 19.12.2026: 22/44 kW AC 9,99; 60–240 kW DC 13,49 TL/kWh, KDV dahil."
+    },
+    "miggo": {
+      "ac": 9.5,
+      "acMax": null,
+      "dc": 12.5,
+      "dcMax": null,
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceUrl": "https://www.mig-go.com/",
+      "note": null,
+      "sourceNote": "Resmî site (18.12.2026 kopyası): ≤22 kW 9,50 ₺/kWh; ≤180 kW 12,50 ₺/kWh; 19.02.2026'dan itibaren. KDV ibaresi yok."
+    },
+    "neva-sarj": {
+      "ac": 9.9,
+      "acMax": null,
+      "dc": 13.9,
+      "dcMax": null,
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceUrl": "https://www.nevasarj.com/sayfalar/istasyonlarimiz/arac-sarj-ac-dc-kwh-fiyat-tarifeleri.html",
+      "note": null,
+      "sourceNote": "Resmî sayfa 19.12.2026: ≤22 kW AC 9.90; ≤240 kW DC 13.90 TL/kWh; 17 Şubat 2026'dan itibaren."
+    },
+    "powersarj": {
+      "ac": 9.9,
+      "acMax": null,
+      "dc": 10.9,
+      "dcMax": null,
+      "checkedAt": "2026-12-24T13:40:00+03:00",
+      "sourceUrl": "https://powersarj.com/fiyatlandirma/",
+      "note": null,
+      "sourceNote": "Resmî sayfa 24.12.2026'da tarayıcıda canlı okundu. Resmî sayfa 19.12.2026 (sayfa değişikliği 10.12.2026): AC Tip 2 ₺9,90/kWh; DC CCS ₺10,90/kWh. araclo.com (02.12.2026) eski değer 11,19/13,99 gösteriyordu; resmî sayfa esas alındı."
+    },
+    "sarjon": {
+      "ac": 10.99,
+      "acMax": null,
+      "dc": 11.99,
+      "dcMax": 13.99,
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceUrl": "https://sarjon.com.tr/fiyatlar/",
+      "note": "DC fiyatı lokasyona göre değişir.",
+      "sourceNote": "Resmî sayfa 19.12.2026: AC 10,99; DC-1 11,99; DC-2 13,99 TL/kWh."
+    },
+    "e-power": {
+      "ac": 8.99,
+      "acMax": null,
+      "dc": 11.99,
+      "dcMax": null,
+      "checkedAt": "2026-12-24T13:40:00+03:00",
+      "sourceUrl": "https://www.petrolofisi.com.tr/urun-ve-hizmetler/e-power",
+      "note": "Fiyat soket tipine göre değişebilir.",
+      "sourceNote": "Resmî sayfa 24.12.2026'da tarayıcıda canlı okundu: AC Tip 2 8.99, DC CCS 11.99 TL/kWh, KDV dahil."
+    },
+    "tesla": {
+      "ac": null,
+      "acMax": null,
+      "dc": 10.4,
+      "dcMax": 13.0,
+      "checkedAt": "2026-12-19",
+      "sourceUrl": "https://www.cnbce.com/otomotiv/tesla-turkiyede-supercharger-fiyatlarina-zam-yapti-h32781",
+      "note": "10,40: Tesla sahipleri · 13,00: diğer markalar.",
+      "sourceNote": "HABER: Temmuz 2026 zammı; 19.12.2026 tarihli yazılarda aynı fiyat. Resmî kaynaktan doğrulayın.",
+      "secondary": true
+    },
+    "astorsarj": {
+      "ac": 8.99,
+      "acMax": null,
+      "dc": 10.9,
+      "dcMax": null,
+      "checkedAt": "2026-12-24T14:00:00+03:00",
+      "sourceUrl": "https://astorsarj.com.tr/",
+      "note": null,
+      "sourceNote": "Resmî sayfa 24.12.2026'da tarayıcıda canlı okundu: AC 8,99, DC 10,90; kullanıcı da istasyonda 10,90 ödediğini doğruladı. Haber listelerindeki 9,89/13,99 eskidir."
+    },
+    "sarjmatik": {
+      "ac": 9.99,
+      "acMax": null,
+      "dc": 12.5,
+      "dcMax": null,
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceUrl": "https://www.sarjmatik.com.tr/ChargingPrices/",
+      "note": null,
+      "sourceNote": "Resmî sayfa: AC 9,99 / DC 12,50."
+    },
+    "lumicle": {
+      "ac": 9.99,
+      "acMax": null,
+      "dc": 13.49,
+      "dcMax": null,
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceUrl": "https://lumicle.com.tr/",
+      "note": null,
+      "sourceNote": "Resmî sayfa: AC 9,99 / DC 13,49, KDV dahil."
+    },
+    "tora": {
+      "ac": 9.99,
+      "acMax": null,
+      "dc": 13.49,
+      "dcMax": null,
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceUrl": "https://torasarj.com/fiyatlar/",
+      "note": null,
+      "sourceNote": "Resmî sayfa: AC 9,99 / DC 13,49, KDV dahil."
+    },
+    "efish": {
+      "ac": 10.99,
+      "acMax": null,
+      "dc": 15.99,
+      "dcMax": null,
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceUrl": "https://www.efish.com.tr/tr/fiyatlandirma/",
+      "note": null,
+      "sourceNote": "Resmî sayfa: AC 10,99 / DC 15,99, 21.10.2026 tarihli."
+    },
+    "adze": {
+      "ac": 9.4,
+      "acMax": null,
+      "dc": 13.4,
+      "dcMax": null,
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceUrl": "https://www.adze.com/tr/fiyat-tarifesi",
+      "note": null,
+      "sourceNote": "Resmî sayfa: AC 9,40 / DC 13,40, KDV dahil."
+    },
+    "varr": {
+      "ac": 9.9,
+      "acMax": null,
+      "dc": 14.9,
+      "dcMax": null,
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceUrl": "https://varr.com.tr/ac-hizli-sarj-10",
+      "note": "DC fiyatı doğrulanamadı; Varr uygulamasından bakın.",
+      "sourceNote": "Resmî sayfalar 24.12.2026: AC 9,90 (ac-hizli-sarj-10), 'Tüm DC Soketler 14,90 TL/kWh' (dc-yuksek-hizli-sarj-11)."
+    },
+    "gioev": {
+      "ac": 9.99,
+      "acMax": null,
+      "dc": 13.73,
+      "dcMax": null,
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceUrl": "https://gioev.com/fiyatlandirma",
+      "note": "Kampanyalı bazı istasyonlarda DC 11,99, AC 7,99 TL.",
+      "sourceNote": "Resmî sayfa: standart tarife AC 9,99 / DC 13,73, 30.09.2026 tarihli."
+    },
+    "rst-chargepoint": {
+      "ac": 5.9,
+      "acMax": null,
+      "dc": 13.99,
+      "dcMax": null,
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceUrl": "https://rstchargepoint.com/",
+      "note": null,
+      "sourceNote": "Resmî sayfa: AC (22 kW) 5,90 / DC (120 kW) 13,99."
+    },
+    "elaris": {
+      "ac": 9.49,
+      "acMax": null,
+      "dc": 10.0,
+      "dcMax": null,
+      "checkedAt": "2026-12-24T14:20:00+03:00",
+      "sourceUrl": "https://elaris.com.tr/elaris-tarife/",
+      "note": null,
+      "sourceNote": "Resmî sayfa: halka açık AC-22 9,49 / DC 10,00 (15.03.2025'ten beri geçerli). 8,49 yalnızca konut tarifesi."
+    }
+  }
+}

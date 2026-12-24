@@ -1,0 +1,414 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-24T14:20:00+03:00",
+  "fees": [
+    {
+      "operatorKey": "zes",
+      "ac": {
+        "freeMinutes": 15,
+        "perMinute": null,
+        "steps": [
+          {
+            "afterMinutes": 15,
+            "total": 150
+          },
+          {
+            "afterMinutes": 30,
+            "total": 300
+          },
+          {
+            "afterMinutes": 45,
+            "total": 450
+          },
+          {
+            "afterMinutes": 60,
+            "total": 500
+          }
+        ],
+        "cap": 500
+      },
+      "dc": {
+        "freeMinutes": 15,
+        "perMinute": null,
+        "steps": [
+          {
+            "afterMinutes": 15,
+            "total": 150
+          },
+          {
+            "afterMinutes": 30,
+            "total": 300
+          },
+          {
+            "afterMinutes": 45,
+            "total": 450
+          },
+          {
+            "afterMinutes": 60,
+            "total": 500
+          }
+        ],
+        "cap": 500
+      },
+      "note": "Tutarlar Ocak 2026 tarihli haberden alındı.",
+      "sourceUrl": "https://www.donanimhaber.com/zes-ten-elektrikli-arac-sarj-tarifelerine-zam--200539",
+      "official": false,
+      "checkedAt": "2026-12-24T13:00:00+03:00"
+    },
+    {
+      "operatorKey": "voltrun",
+      "ac": {
+        "freeMinutes": 10,
+        "perMinute": 1.5,
+        "steps": [],
+        "cap": null
+      },
+      "dc": {
+        "freeMinutes": 10,
+        "perMinute": 5,
+        "steps": [],
+        "cap": null
+      },
+      "note": "Tesise göre değişebilir.",
+      "sourceUrl": "https://www.voltrun.com/tr/tarifeler",
+      "official": true,
+      "checkedAt": "2026-12-24T13:00:00+03:00"
+    },
+    {
+      "operatorKey": "tesla",
+      "ac": null,
+      "dc": {
+        "freeMinutes": 5,
+        "perMinute": 10,
+        "steps": [],
+        "cap": null
+      },
+      "note": "Yalnızca istasyonun en az yarısı doluyken alınır. İstasyon tamamen doluysa dakikası 20 TL.",
+      "sourceUrl": "https://www.tesla.com/tr_tr/support/charging/supercharger/fees",
+      "official": true,
+      "checkedAt": "2026-12-24T13:00:00+03:00"
+    },
+    {
+      "operatorKey": "otopriz",
+      "ac": {
+        "freeMinutes": 15,
+        "perMinute": 5,
+        "steps": [],
+        "cap": null
+      },
+      "dc": {
+        "freeMinutes": 15,
+        "perMinute": 5,
+        "steps": [],
+        "cap": null
+      },
+      "note": "Her istasyonda uygulanmayabilir.",
+      "sourceUrl": "https://otopriz.com.tr/uyelik-ve-tarifeler",
+      "official": true,
+      "checkedAt": "2026-12-24T13:00:00+03:00"
+    },
+    {
+      "operatorKey": "otojet",
+      "ac": {
+        "freeMinutes": 30,
+        "perMinute": 3,
+        "steps": [],
+        "cap": null
+      },
+      "dc": {
+        "freeMinutes": 15,
+        "perMinute": 5,
+        "steps": [],
+        "cap": null
+      },
+      "note": "Seçili istasyonlarda uygulanır.",
+      "sourceUrl": "https://www.oto-jet.com.tr/fiyatlarimiz.html",
+      "official": true,
+      "checkedAt": "2026-12-24T13:00:00+03:00"
+    },
+    {
+      "operatorKey": "tuncmatik",
+      "ac": {
+        "freeMinutes": 15,
+        "perMinute": 4,
+        "steps": [],
+        "cap": null
+      },
+      "dc": {
+        "freeMinutes": 15,
+        "perMinute": 10,
+        "steps": [],
+        "cap": null
+      },
+      "note": null,
+      "sourceUrl": "https://tuncmatikcharge.com",
+      "official": true,
+      "checkedAt": "2026-12-24T13:00:00+03:00"
+    },
+    {
+      "operatorKey": "d-charge",
+      "ac": {
+        "freeMinutes": 15,
+        "perMinute": null,
+        "steps": [
+          {
+            "afterMinutes": 15,
+            "total": 150
+          },
+          {
+            "afterMinutes": 30,
+            "total": 300
+          },
+          {
+            "afterMinutes": 45,
+            "total": 450
+          }
+        ],
+        "cap": null
+      },
+      "dc": {
+        "freeMinutes": 15,
+        "perMinute": null,
+        "steps": [
+          {
+            "afterMinutes": 15,
+            "total": 150
+          },
+          {
+            "afterMinutes": 30,
+            "total": 300
+          },
+          {
+            "afterMinutes": 45,
+            "total": 450
+          }
+        ],
+        "cap": null
+      },
+      "note": "Her 15 dakika için 150 TL; en fazla 60 dakika ücretlendirilir.",
+      "sourceUrl": "https://dcharge.com.tr/tarifeler",
+      "official": true,
+      "checkedAt": "2026-12-24T13:00:00+03:00"
+    },
+    {
+      "operatorKey": "econ",
+      "ac": {
+        "freeMinutes": 15,
+        "perMinute": 5,
+        "steps": [],
+        "cap": null
+      },
+      "dc": {
+        "freeMinutes": 15,
+        "perMinute": 5,
+        "steps": [],
+        "cap": null
+      },
+      "note": "Operatörün listelediği tesislerde uygulanır. Operatörün sayfasındaki bilgi Ocak 2025 tarihli.",
+      "sourceUrl": "https://econ.net.tr",
+      "official": false,
+      "checkedAt": "2026-12-24T13:00:00+03:00"
+    },
+    {
+      "operatorKey": "beefull",
+      "ac": {
+        "freeMinutes": 60,
+        "perMinute": null,
+        "steps": [
+          {
+            "afterMinutes": 60,
+            "total": 150
+          },
+          {
+            "afterMinutes": 120,
+            "total": 300
+          },
+          {
+            "afterMinutes": 180,
+            "total": 450
+          },
+          {
+            "afterMinutes": 240,
+            "total": 500
+          }
+        ],
+        "cap": null
+      },
+      "dc": {
+        "freeMinutes": 15,
+        "perMinute": null,
+        "steps": [
+          {
+            "afterMinutes": 15,
+            "total": 150
+          },
+          {
+            "afterMinutes": 30,
+            "total": 300
+          },
+          {
+            "afterMinutes": 45,
+            "total": 450
+          },
+          {
+            "afterMinutes": 60,
+            "total": 600
+          }
+        ],
+        "cap": null
+      },
+      "note": null,
+      "sourceUrl": "https://beefull.com/tarifeler/elektrikli-arac-tarifesi/",
+      "official": true,
+      "checkedAt": "2026-12-24T13:00:00+03:00"
+    },
+    {
+      "operatorKey": "toger",
+      "ac": {
+        "freeMinutes": 15,
+        "perMinute": 5,
+        "steps": [],
+        "cap": 450
+      },
+      "dc": {
+        "freeMinutes": 15,
+        "perMinute": 5,
+        "steps": [],
+        "cap": 450
+      },
+      "note": null,
+      "sourceUrl": "https://toger.co",
+      "official": true,
+      "checkedAt": "2026-12-24T13:00:00+03:00"
+    },
+    {
+      "operatorKey": "esarj",
+      "ac": {
+        "freeMinutes": 15,
+        "perMinute": null,
+        "steps": [],
+        "cap": 2500
+      },
+      "dc": {
+        "freeMinutes": 15,
+        "perMinute": null,
+        "steps": [],
+        "cap": 2800
+      },
+      "note": "Ücret beklenen süreye göre artar; ara tutarlar operatörün sayfasında.",
+      "sourceUrl": "https://esarj.com/fiyatlandirma",
+      "official": true,
+      "checkedAt": "2026-12-24T13:00:00+03:00"
+    },
+    {
+      "operatorKey": "astorsarj",
+      "note": null,
+      "sourceUrl": "https://astorsarj.com.tr/",
+      "noFee": true,
+      "ac": null,
+      "dc": null,
+      "official": true,
+      "checkedAt": "2026-12-24T14:00:00+03:00"
+    },
+    {
+      "operatorKey": "oncharge",
+      "note": null,
+      "sourceUrl": "https://oncharge.com.tr/fiyatlar",
+      "noFee": true,
+      "ac": null,
+      "dc": null,
+      "official": true,
+      "checkedAt": "2026-12-24T14:00:00+03:00"
+    },
+    {
+      "operatorKey": "aksa-sarj",
+      "note": null,
+      "sourceUrl": "https://www.aksasarj.com.tr/tr/ucretler",
+      "ac": null,
+      "dc": {
+        "freeMinutes": 15,
+        "perMinute": 10,
+        "steps": [],
+        "cap": null
+      },
+      "official": true,
+      "checkedAt": "2026-12-24T14:00:00+03:00"
+    },
+    {
+      "operatorKey": "neva-sarj",
+      "ac": {
+        "freeMinutes": 15,
+        "perMinute": 10,
+        "steps": [],
+        "cap": 1000
+      },
+      "dc": {
+        "freeMinutes": 15,
+        "perMinute": 10,
+        "steps": [],
+        "cap": 1000
+      },
+      "note": null,
+      "sourceUrl": "https://www.nevasarj.com/sayfalar/istasyonlarimiz/arac-sarj-ac-dc-kwh-fiyat-tarifeleri.html",
+      "official": true,
+      "checkedAt": "2026-12-24T14:20:00+03:00"
+    },
+    {
+      "operatorKey": "gioev",
+      "ac": {
+        "freeMinutes": 10,
+        "perMinute": 5,
+        "steps": [],
+        "cap": null
+      },
+      "dc": {
+        "freeMinutes": 10,
+        "perMinute": 5,
+        "steps": [],
+        "cap": null
+      },
+      "note": null,
+      "sourceUrl": "https://gioev.com/fiyatlandirma",
+      "official": true,
+      "checkedAt": "2026-12-24T14:20:00+03:00"
+    },
+    {
+      "operatorKey": "sarjon",
+      "ac": {
+        "freeMinutes": 15,
+        "perMinute": 2,
+        "steps": [],
+        "cap": null
+      },
+      "dc": {
+        "freeMinutes": 15,
+        "perMinute": 2,
+        "steps": [],
+        "cap": null
+      },
+      "note": "AC'de 22.00–08.00 arasında alınmaz.",
+      "sourceUrl": "https://sarjon.com.tr/fiyatlar/",
+      "official": true,
+      "checkedAt": "2026-12-24T14:20:00+03:00"
+    },
+    {
+      "operatorKey": "efish",
+      "ac": {
+        "freeMinutes": 0,
+        "perMinute": 5,
+        "steps": [],
+        "cap": null
+      },
+      "dc": {
+        "freeMinutes": 0,
+        "perMinute": 10,
+        "steps": [],
+        "cap": null
+      },
+      "note": "Kaç dakika sonra başladığı sayfada yazmıyor.",
+      "sourceUrl": "https://www.efish.com.tr/tr/fiyatlandirma/",
+      "official": true,
+      "checkedAt": "2026-12-24T14:20:00+03:00"
+    }
+  ]
+}

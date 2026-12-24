@@ -1,0 +1,42 @@
+name: Pages yayını
+
+# docs/ klasörünü GitHub Pages'e yayınlar. İnsan eliyle yapılan push'larda (ilk yükleme,
+# docs/ altında elle düzenleme) ve elle tetiklenince çalışır. Fiyat/istasyon iş akışları
+# kendi yayınlarını kendileri yapar (GITHUB_TOKEN commit'leri bu iş akışını tetiklemez).
+on:
+  push:
+    branches: [main]
+    paths:
+      - "docs/**"
+  workflow_dispatch:
+
+concurrency:
+  group: sarjmetre-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Depoyu al
+        uses: actions/checkout@v4
+
+      - name: Pages yapılandır
+        uses: actions/configure-pages@v5
+
+      - name: docs/ klasörünü paketle
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+      - name: GitHub Pages'e yayınla
+        id: deployment
+        uses: actions/deploy-pages@v4

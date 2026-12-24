@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Şarjmetre — veri uçları (v1)</title>
+<style>
+  body { font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1rem; color: #1f2937; }
+  h1 { font-size: 1.5rem; margin-bottom: .25rem; }
+  code { background: #f3f4f6; padding: .1rem .3rem; border-radius: 4px; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+  th, td { text-align: left; padding: .45rem .5rem; border-bottom: 1px solid #e5e7eb; vertical-align: top; }
+  small, .muted { color: #6b7280; }
+</style>
+</head>
+<body>
+<h1>Şarjmetre — veri uçları</h1>
+<p class="muted">Şarj operatörlerinin AC/DC kWh fiyatları. Şema sürümü 1, tüm tarihler ISO 8601 (<code>+03:00</code>), fiyatlar TL/kWh, KDV dahil.</p>
+
+<table>
+  <tr><th>Dosya</th><th>İçerik</th><th>Güncelleme</th></tr>
+  <tr><td><a href="v1/meta.json"><code>v1/meta.json</code></a></td><td>Sürüm hash'leri, son güncelleme zamanları (uygulama sık yoklar)</td><td>her yazımda</td></tr>
+  <tr><td><a href="v1/prices.json"><code>v1/prices.json</code></a></td><td>Operatör AC/DC fiyatları, kaynak sayfası, son kontrol</td><td>günde 3 kontrol</td></tr>
+  <tr><td><a href="v1/history.json"><code>v1/history.json</code></a></td><td>Fiyat değişim geçmişi (basamak serileri)</td><td>fiyat değişince</td></tr>
+  <tr><td><a href="v1/health.json"><code>v1/health.json</code></a></td><td>Bakımcı için: operatör başına son okuma durumu</td><td>her yazımda</td></tr>
+</table>
+
+<h2>Kaynaklar</h2>
+<ul>
+  <li>Fiyatlar: operatörlerin resmi web sayfaları (her kaydın <code>sourceUrl</code> alanı). <code>sourceType: "manual"</code> kayıtlar bakımcı tarafından girilmiş/doğrulanmıştır; <code>"secondary"</code> kayıtlar resmî sayfa okunamadığı için haber/derleme sitesinden alınmıştır (teyit edin).</li>
+</ul>
+<p class="muted">Fiyatlar bilgilendirme amaçlıdır; lokasyon/saat bazlı indirimler ve kampanyalar kapsanmayabilir. Şarj öncesi operatör uygulamasındaki fiyat esastır. Operatör adları sahiplerinin ticari markalarıdır.</p>
+</body>
+</html>

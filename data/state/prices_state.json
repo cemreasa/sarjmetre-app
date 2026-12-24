@@ -1,0 +1,581 @@
+{
+  "operators": {
+    "zes": {
+      "published": {
+        "ac": {
+          "price": 10.99,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 12.99,
+          "maxPrice": 16.49,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "trugo": {
+      "published": {
+        "ac": {
+          "price": 9.95,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 12.0,
+          "maxPrice": 14.98,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "esarj": {
+      "published": {
+        "ac": {
+          "price": 9.9,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 9.9,
+          "maxPrice": 14.9,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "wat-mobilite": {
+      "published": {
+        "ac": {
+          "price": 9.99,
+          "maxPrice": 10.99,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 11.99,
+          "maxPrice": 14.49,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "otopriz": {
+      "published": {
+        "ac": {
+          "price": 7.92,
+          "maxPrice": 9.9,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 9.73,
+          "maxPrice": 13.9,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "voltrun": {
+      "published": {
+        "ac": {
+          "price": 9.9,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 12.9,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "en-yakit": {
+      "published": {
+        "ac": null,
+        "dc": {
+          "price": 14.9,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "ovolt": {
+      "published": {
+        "ac": {
+          "price": 9.99,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 10.49,
+          "maxPrice": 14.49,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "oncharge": {
+      "published": {
+        "ac": {
+          "price": 9.99,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 13.5,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "otojet": {
+      "published": {
+        "ac": {
+          "price": 10.99,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 15.49,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "d-charge": {
+      "published": {
+        "ac": {
+          "price": 10.9,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 14.9,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "zeplin": {
+      "published": {
+        "ac": {
+          "price": 9.5,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 12.0,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "shell": {
+      "published": {
+        "ac": {
+          "price": 11.99,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 15.99,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "tuncmatik": {
+      "published": {
+        "ac": {
+          "price": 10.99,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 15.49,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "otowatt": {
+      "published": {
+        "ac": {
+          "price": 10.99,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 13.99,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "beefull": {
+      "published": {
+        "ac": {
+          "price": 9.9,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 13.99,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "aksa-sarj": {
+      "published": {
+        "ac": {
+          "price": 9.9,
+          "maxPrice": 10.9,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 11.99,
+          "maxPrice": 13.99,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "mks-sarj": {
+      "published": {
+        "ac": {
+          "price": 9.49,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 13.99,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "toger": {
+      "published": {
+        "ac": {
+          "price": 9.9,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 13.39,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "cv-charging": {
+      "published": {
+        "ac": {
+          "price": 9.99,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 13.49,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "miggo": {
+      "published": {
+        "ac": {
+          "price": 9.5,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 12.5,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "neva-sarj": {
+      "published": {
+        "ac": {
+          "price": 9.9,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 13.9,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "powersarj": {
+      "published": {
+        "ac": {
+          "price": 9.9,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 10.9,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "sarjon": {
+      "published": {
+        "ac": {
+          "price": 10.99,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 11.99,
+          "maxPrice": 13.99,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "e-power": {
+      "published": {
+        "ac": {
+          "price": 8.99,
+          "maxPrice": null,
+          "previousPrice": 8.49,
+          "changedAt": "2026-09-21T00:00:00+03:00"
+        },
+        "dc": {
+          "price": 11.99,
+          "maxPrice": null,
+          "previousPrice": 10.99,
+          "changedAt": "2026-09-21T00:00:00+03:00"
+        }
+      }
+    },
+    "k-sarj": {},
+    "aostechnology": {},
+    "tesla": {
+      "published": {
+        "ac": null,
+        "dc": {
+          "price": 10.4,
+          "maxPrice": 13.0,
+          "previousPrice": 12.3,
+          "changedAt": "2026-07-03T00:00:00+03:00"
+        }
+      }
+    },
+    "i-sarj": {},
+    "sarjmatik": {
+      "published": {
+        "ac": {
+          "price": 9.99,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 12.5,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "lumicle": {
+      "published": {
+        "ac": {
+          "price": 9.99,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 13.49,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "tora": {
+      "published": {
+        "ac": {
+          "price": 9.99,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 13.49,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "efish": {
+      "published": {
+        "ac": {
+          "price": 10.99,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 15.99,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "adze": {
+      "published": {
+        "ac": {
+          "price": 9.4,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 13.4,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "varr": {
+      "published": {
+        "ac": {
+          "price": 9.9,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 14.9,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "rst-chargepoint": {
+      "published": {
+        "ac": {
+          "price": 5.9,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 13.99,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "astorsarj": {
+      "published": {
+        "ac": {
+          "price": 8.99,
+          "maxPrice": null,
+          "previousPrice": 9.89,
+          "changedAt": "2026-11-06T00:00:00+03:00"
+        },
+        "dc": {
+          "price": 10.9,
+          "maxPrice": null,
+          "previousPrice": 13.99,
+          "changedAt": "2026-11-06T00:00:00+03:00"
+        }
+      }
+    },
+    "5-sarj": {},
+    "volti": {},
+    "gioev": {
+      "published": {
+        "ac": {
+          "price": 9.99,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 13.73,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "elaris": {
+      "published": {
+        "ac": {
+          "price": 9.49,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        },
+        "dc": {
+          "price": 10.0,
+          "maxPrice": null,
+          "previousPrice": null,
+          "changedAt": null
+        }
+      }
+    },
+    "evbee": {}
+  },
+  "schemaVersion": 1,
+  "lastWriteAt": "2026-12-24T14:21:45+03:00",
+  "contentHash": "8a4aae8a",
+  "pricesUpdatedAt": "2026-12-24T14:21:45+03:00",
+  "robots": {}
+}

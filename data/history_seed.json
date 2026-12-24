@@ -1,0 +1,47 @@
+{
+  "_aciklama": "history.json ilk kez oluşturulurken kullanılan, KAYNAKLI eski fiyat noktaları. Fiyat = uygulamada büyük yazılan fiyat (aralıkta üst uç). Tarih = fiyatın geçerli olduğu bilinen ilk an (resmî 'geçerlilik' tarihi ya da haber tarihi). Kaynağı olmayan nokta eklenmez. history.json oluştuktan sonra bu dosya okunmaz.",
+  "operators": {
+    "wat-mobilite": {
+      "ac": [{"date": "2026-10-08", "price": 10.99, "source": "watmobilite.com/cozumler/kamusal-alanlar — 'AC ve DC şarj tarifeleri 8 Ekim 2026 tarihinden itibaren geçerlidir'"}],
+      "dc": [{"date": "2026-10-08", "price": 14.49, "source": "aynı sayfa"}]
+    },
+    "otopriz": {
+      "ac": [{"date": "2026-01-20", "price": 9.90, "source": "otopriz.com.tr/uyelik-ve-tarifeler — '20.01.2026 tarihinden itibaren geçerli'"}],
+      "dc": [{"date": "2026-01-20", "price": 13.90, "source": "aynı sayfa"}]
+    },
+    "voltrun": {
+      "ac": [{"date": "2026-01-14", "price": 9.90, "source": "voltrun.com/tr/tarifeler — '14.01.2026 tarihinden itibaren geçerli'"}],
+      "dc": [{"date": "2026-01-14", "price": 12.90, "source": "aynı sayfa"}]
+    },
+    "oncharge": {
+      "ac": [{"date": "2026-10-30", "price": 9.99, "source": "oncharge.com.tr/fiyatlar — '30 Ekim 2026 tarihinden beri'"}],
+      "dc": [{"date": "2026-10-30", "price": 13.50, "source": "aynı sayfa"}]
+    },
+    "aksa-sarj": {
+      "ac": [{"date": "2026-08-07", "price": 10.90, "source": "aksasarj.com.tr/tr/ucretler — '7 Ağustos 2026 tarihi itibarıyla geçerlidir'"}],
+      "dc": [{"date": "2026-08-07", "price": 13.99, "source": "aynı sayfa"}]
+    },
+    "mks-sarj": {
+      "ac": [{"date": "2026-04-11", "price": 9.49, "source": "mkssarj.com/tarife — '11.04.2026 tarihi itibariyle geçerli'"}],
+      "dc": [{"date": "2026-04-11", "price": 13.99, "source": "aynı sayfa"}]
+    },
+    "miggo": {
+      "ac": [{"date": "2026-02-19", "price": 9.50, "source": "mig-go.com — '19.02.2026' itibarıyla"}],
+      "dc": [{"date": "2026-02-19", "price": 12.50, "source": "aynı sayfa"}]
+    },
+    "neva-sarj": {
+      "ac": [{"date": "2026-02-17", "price": 9.90, "source": "nevasarj.com — '17 Şubat 2026 tarihi itibariyle geçerlidir'"}],
+      "dc": [{"date": "2026-02-17", "price": 13.90, "source": "aynı sayfa"}]
+    },
+    "esarj": {
+      "ac": [{"date": "2026-01-01", "price": 9.90, "source": "DonanımHaber 03.07.2026 — son standart fiyat güncellemesi 1 Ocak 2026'da yürürlüğe girdi (AC 9,90)"}]
+    },
+    "tesla": {
+      "dc": [
+        {"date": "2026-04-17", "price": 11.70, "source": "Diğer markalar (üst fiyat) 11,70 TL/kWh — tamindir.com Şubat 2026 listesi; gzt.com zam haberi (11,70 → 12,30)"},
+        {"date": "2026-04-30", "price": 12.30, "source": "Diğer markalar 11,70 → 12,30 — gzt.com (30 Nisan zammı)"},
+        {"date": "2026-07-03", "price": 13.00, "source": "Diğer markalar 13,00 TL/kWh — DonanımHaber 03.07.2026"}
+      ]
+    }
+  }
+}
