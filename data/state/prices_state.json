@@ -15,7 +15,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-25T13:58:07+03:00",
+      "lastSuccessAt": "2026-12-25T19:55:48+03:00",
       "lastOfficial": {
         "ac": [
           10.99,
@@ -44,7 +44,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-25T13:58:07+03:00",
+      "lastSuccessAt": "2026-12-25T19:55:48+03:00",
       "lastOfficial": {
         "ac": [
           9.95,
@@ -73,7 +73,7 @@
           "changedAt": null
         }
       },
-      "consecutiveFailures": 7,
+      "consecutiveFailures": 8,
       "lastError": "robots.txt bu sayfaya izin vermiyor",
       "failingSince": "2026-12-24T18:53:44+03:00"
     },
@@ -92,7 +92,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-25T13:58:07+03:00",
+      "lastSuccessAt": "2026-12-25T19:55:48+03:00",
       "lastOfficial": {
         "ac": [
           9.99,
@@ -121,7 +121,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-25T13:58:07+03:00",
+      "lastSuccessAt": "2026-12-25T19:55:48+03:00",
       "lastOfficial": {
         "ac": [
           7.92,
@@ -150,7 +150,7 @@
           "changedAt": null
         }
       },
-      "consecutiveFailures": 7,
+      "consecutiveFailures": 8,
       "lastError": "HTTP 429",
       "failingSince": "2026-12-24T18:53:44+03:00"
     },
@@ -164,7 +164,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-25T13:58:07+03:00",
+      "lastSuccessAt": "2026-12-25T19:55:48+03:00",
       "lastOfficial": {
         "ac": null,
         "dc": [
@@ -190,7 +190,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-25T13:58:07+03:00",
+      "lastSuccessAt": "2026-12-25T19:55:48+03:00",
       "lastOfficial": {
         "ac": [
           9.99,
@@ -219,7 +219,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-25T13:58:07+03:00",
+      "lastSuccessAt": "2026-12-25T19:55:48+03:00",
       "lastOfficial": {
         "ac": [
           9.99,
@@ -248,7 +248,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-25T13:58:07+03:00",
+      "lastSuccessAt": "2026-12-25T19:55:48+03:00",
       "lastOfficial": {
         "ac": [
           10.99,
@@ -277,7 +277,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-25T13:58:07+03:00",
+      "lastSuccessAt": "2026-12-25T19:55:48+03:00",
       "lastOfficial": {
         "ac": [
           10.9,
@@ -306,7 +306,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-25T13:58:07+03:00",
+      "lastSuccessAt": "2026-12-25T19:55:48+03:00",
       "lastOfficial": {
         "ac": [
           9.5,
@@ -335,7 +335,7 @@
           "changedAt": null
         }
       },
-      "consecutiveFailures": 7,
+      "consecutiveFailures": 8,
       "lastError": "sayfada 'kWh' geçmiyor (içerik JS ile yükleniyor olabilir)",
       "failingSince": "2026-12-24T18:53:44+03:00"
     },
@@ -354,7 +354,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-25T13:58:07+03:00",
+      "lastSuccessAt": "2026-12-25T19:55:48+03:00",
       "lastOfficial": {
         "ac": [
           10.99,
@@ -383,7 +383,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-25T13:58:07+03:00",
+      "lastSuccessAt": "2026-12-25T19:55:48+03:00",
       "lastOfficial": {
         "ac": [
           10.99,
@@ -412,7 +412,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-25T13:58:07+03:00",
+      "lastSuccessAt": "2026-12-25T19:55:48+03:00",
       "lastOfficial": {
         "ac": [
           9.9,
@@ -441,7 +441,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-25T13:58:07+03:00",
+      "lastSuccessAt": "2026-12-25T19:55:48+03:00",
       "lastOfficial": {
         "ac": [
           9.9,
@@ -470,7 +470,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-25T13:58:07+03:00",
+      "lastSuccessAt": "2026-12-25T19:55:48+03:00",
       "lastOfficial": {
         "ac": [
           9.49,
@@ -499,7 +499,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-25T13:58:07+03:00",
+      "lastSuccessAt": "2026-12-25T19:55:48+03:00",
       "lastOfficial": {
         "ac": [
           9.9,
@@ -528,7 +528,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-25T13:58:07+03:00",
+      "lastSuccessAt": "2026-12-25T19:55:48+03:00",
       "lastOfficial": {
         "ac": [
           9.99,
@@ -559,7 +559,7 @@
       },
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-25T13:58:07+03:00",
+      "lastSuccessAt": "2026-12-25T19:55:48+03:00",
       "lastOfficial": {
         "ac": [
           9.5,
@@ -586,7 +586,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-25T13:58:07+03:00",
+      "lastSuccessAt": "2026-12-25T19:55:48+03:00",
       "lastOfficial": {
         "ac": [
           9.9,
@@ -615,7 +615,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-25T13:58:07+03:00",
+      "lastSuccessAt": "2026-12-25T19:55:48+03:00",
       "lastOfficial": {
         "ac": [
           9.9,
@@ -644,7 +644,7 @@
           "changedAt": null
         }
       },
-      "consecutiveFailures": 1,
+      "consecutiveFailures": 2,
       "lastError": "sayfada 'kWh' geçmiyor (içerik JS ile yükleniyor olabilir)",
       "lastSuccessAt": "2026-12-25T08:10:57+03:00",
       "lastOfficial": {
@@ -674,7 +674,7 @@
           "changedAt": "2026-09-21T00:00:00+03:00"
         }
       },
-      "lastSuccessAt": "2026-12-25T13:58:07+03:00",
+      "lastSuccessAt": "2026-12-25T19:55:48+03:00",
       "lastOfficial": {
         "ac": [
           8.99,
@@ -702,7 +702,7 @@
       }
     },
     "i-sarj": {
-      "lastSuccessAt": "2026-12-25T13:58:07+03:00",
+      "lastSuccessAt": "2026-12-25T19:55:48+03:00",
       "lastOfficial": {
         "ac": [
           9.98,
@@ -745,7 +745,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-25T08:10:57+03:00",
+      "lastSuccessAt": "2026-12-25T19:55:48+03:00",
       "lastOfficial": {
         "ac": [
           9.99,
@@ -756,9 +756,8 @@
           null
         ]
       },
-      "consecutiveFailures": 1,
-      "lastError": "AC fiyatı bulunamadı (etiketler: ['\\\\bac\\\\b'])",
-      "failingSince": "2026-12-25T13:58:07+03:00"
+      "consecutiveFailures": 0,
+      "lastError": null
     },
     "lumicle": {
       "published": {
@@ -775,7 +774,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-25T13:58:07+03:00",
+      "lastSuccessAt": "2026-12-25T19:55:48+03:00",
       "lastOfficial": {
         "ac": [
           9.99,
@@ -804,7 +803,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-25T13:58:07+03:00",
+      "lastSuccessAt": "2026-12-25T19:55:48+03:00",
       "lastOfficial": {
         "ac": [
           9.99,
@@ -833,7 +832,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-25T13:58:07+03:00",
+      "lastSuccessAt": "2026-12-25T19:55:48+03:00",
       "lastOfficial": {
         "ac": [
           10.99,
@@ -862,7 +861,7 @@
           "changedAt": null
         }
       },
-      "consecutiveFailures": 7,
+      "consecutiveFailures": 8,
       "lastError": "HTTP 429",
       "failingSince": "2026-12-24T18:53:44+03:00"
     },
@@ -881,7 +880,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-25T13:58:07+03:00",
+      "lastSuccessAt": "2026-12-25T19:55:48+03:00",
       "lastOfficial": {
         "ac": [
           9.9,
@@ -910,7 +909,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-25T13:58:07+03:00",
+      "lastSuccessAt": "2026-12-25T19:55:48+03:00",
       "lastOfficial": {
         "ac": [
           5.9,
@@ -977,132 +976,132 @@
     "evbee": {}
   },
   "schemaVersion": 1,
-  "lastWriteAt": "2026-12-25T13:58:07+03:00",
-  "contentHash": "2dba6f24",
-  "pricesUpdatedAt": "2026-12-25T13:58:07+03:00",
+  "lastWriteAt": "2026-12-25T19:55:48+03:00",
+  "contentHash": "e0f9437d",
+  "pricesUpdatedAt": "2026-12-25T19:55:48+03:00",
   "robots": {
     "https://esarj.com/fiyatlandirma": {
-      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "checkedAt": "2026-12-25T19:55:48+03:00",
       "allowed": false
     },
     "https://zes.net/tr/fiyatlandirma": {
-      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "checkedAt": "2026-12-25T19:55:48+03:00",
       "allowed": true
     },
     "https://www.watmobilite.com/cozumler/kamusal-alanlar": {
-      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "checkedAt": "2026-12-25T19:55:48+03:00",
       "allowed": true
     },
     "https://trugo.com.tr/price": {
-      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "checkedAt": "2026-12-25T19:55:48+03:00",
       "allowed": true
     },
     "https://ovolt.com.tr/tarifeler": {
-      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "checkedAt": "2026-12-25T19:55:48+03:00",
       "allowed": true
     },
     "https://otopriz.com.tr/uyelik-ve-tarifeler": {
-      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "checkedAt": "2026-12-25T19:55:48+03:00",
       "allowed": true
     },
     "https://oncharge.com.tr/fiyatlar": {
-      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "checkedAt": "2026-12-25T19:55:48+03:00",
       "allowed": true
     },
     "https://www.oto-jet.com.tr/fiyatlarimiz": {
-      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "checkedAt": "2026-12-25T19:55:48+03:00",
       "allowed": true
     },
     "https://www.enyakit.com.tr/ucretlendirme": {
-      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "checkedAt": "2026-12-25T19:55:48+03:00",
       "allowed": true
     },
     "https://dcharge.com.tr/tarifeler": {
-      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "checkedAt": "2026-12-25T19:55:48+03:00",
       "allowed": true
     },
     "https://tuncmatikcharge.com/fiyatlar/": {
-      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "checkedAt": "2026-12-25T19:55:48+03:00",
       "allowed": true
     },
     "https://www.zeplinenerji.com/": {
-      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "checkedAt": "2026-12-25T19:55:48+03:00",
       "allowed": true
     },
     "https://www.otowatt.com.tr/tarifelerimiz": {
-      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "checkedAt": "2026-12-25T19:55:48+03:00",
       "allowed": true
     },
     "https://www.shell.com.tr/suruculer/shell-recharge-turkiye/fiyat-tarifesi.html": {
-      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "checkedAt": "2026-12-25T19:55:48+03:00",
       "allowed": true
     },
     "https://beefull.com/tarifeler/elektrikli-arac-tarifesi/": {
-      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "checkedAt": "2026-12-25T19:55:48+03:00",
       "allowed": true
     },
     "https://cv-charging.com/tr/arac-sarj-tarifeleri": {
-      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "checkedAt": "2026-12-25T19:55:48+03:00",
       "allowed": true
     },
     "https://www.aksasarj.com.tr/tr/ucretler": {
-      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "checkedAt": "2026-12-25T19:55:48+03:00",
       "allowed": true
     },
     "https://toger.co/en": {
-      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "checkedAt": "2026-12-25T19:55:48+03:00",
       "allowed": true
     },
     "https://mkssarj.com/tarife": {
-      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "checkedAt": "2026-12-25T19:55:48+03:00",
       "allowed": true
     },
     "https://powersarj.com/fiyatlandirma/": {
-      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "checkedAt": "2026-12-25T19:55:48+03:00",
       "allowed": true
     },
     "https://www.mig-go.com/": {
-      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "checkedAt": "2026-12-25T19:55:48+03:00",
       "allowed": true
     },
     "https://www.nevasarj.com/sayfalar/istasyonlarimiz/arac-sarj-ac-dc-kwh-fiyat-tarifeleri.html": {
-      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "checkedAt": "2026-12-25T19:55:48+03:00",
       "allowed": true
     },
     "https://www.petrolofisi.com.tr/urun-ve-hizmetler/e-power": {
-      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "checkedAt": "2026-12-25T19:55:48+03:00",
       "allowed": true
     },
     "https://www.sarjmatik.com.tr/ChargingPrices/": {
-      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "checkedAt": "2026-12-25T19:55:48+03:00",
       "allowed": true
     },
     "https://www.adze.com/tr/fiyat-tarifesi": {
-      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "checkedAt": "2026-12-25T19:55:48+03:00",
       "allowed": true
     },
     "https://torasarj.com/fiyatlar/": {
-      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "checkedAt": "2026-12-25T19:55:48+03:00",
       "allowed": true
     },
     "https://lumicle.com.tr": {
-      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "checkedAt": "2026-12-25T19:55:48+03:00",
       "allowed": true
     },
     "https://www.efish.com.tr/tr/fiyatlandirma/": {
-      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "checkedAt": "2026-12-25T19:55:48+03:00",
       "allowed": true
     },
     "https://varr.com.tr/": {
-      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "checkedAt": "2026-12-25T19:55:48+03:00",
       "allowed": true
     },
     "https://www.isarj.com/tarifeler/": {
-      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "checkedAt": "2026-12-25T19:55:48+03:00",
       "allowed": true
     },
     "https://rstchargepoint.com/": {
-      "checkedAt": "2026-12-24T18:53:44+03:00",
+      "checkedAt": "2026-12-25T19:55:48+03:00",
       "allowed": true
     },
     "https://sarjon.com.tr/fiyatlar/": {
