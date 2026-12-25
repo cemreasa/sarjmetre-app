@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T08:10:57+03:00",
+  "updatedAt": "2026-12-25T13:58:07+03:00",
   "currency": "TRY",
   "vatIncluded": true,
   "operators": [
@@ -46,7 +46,7 @@
       },
       "sourceUrl": "https://www.aksasarj.com.tr/tr/ucretler",
       "sourceType": "official",
-      "checkedAt": "2026-12-25T08:10:57+03:00",
+      "checkedAt": "2026-12-25T13:58:07+03:00",
       "stale": false,
       "note": "Fiyat istasyona ve şarjın başladığı saate göre değişir."
     },
@@ -92,7 +92,7 @@
       },
       "sourceUrl": "https://beefull.com/tarifeler/elektrikli-arac-tarifesi/",
       "sourceType": "official",
-      "checkedAt": "2026-12-25T08:10:57+03:00",
+      "checkedAt": "2026-12-25T13:58:07+03:00",
       "stale": false,
       "note": null
     },
@@ -115,7 +115,7 @@
       },
       "sourceUrl": "https://cv-charging.com/tr/arac-sarj-tarifeleri",
       "sourceType": "official",
-      "checkedAt": "2026-12-25T08:10:57+03:00",
+      "checkedAt": "2026-12-25T13:58:07+03:00",
       "stale": false,
       "note": null
     },
@@ -138,7 +138,7 @@
       },
       "sourceUrl": "https://dcharge.com.tr/tarifeler",
       "sourceType": "official",
-      "checkedAt": "2026-12-25T08:10:57+03:00",
+      "checkedAt": "2026-12-25T13:58:07+03:00",
       "stale": false,
       "note": "Fiyat lokasyon ve sokete göre değişebilir."
     },
@@ -161,7 +161,7 @@
       },
       "sourceUrl": "https://www.efish.com.tr/tr/fiyatlandirma/",
       "sourceType": "official",
-      "checkedAt": "2026-12-25T08:10:57+03:00",
+      "checkedAt": "2026-12-25T13:58:07+03:00",
       "stale": false,
       "note": null
     },
@@ -202,7 +202,7 @@
       },
       "sourceUrl": "https://www.enyakit.com.tr/ucretlendirme",
       "sourceType": "official",
-      "checkedAt": "2026-12-25T08:10:57+03:00",
+      "checkedAt": "2026-12-25T13:58:07+03:00",
       "stale": false,
       "note": "Ağın tamamı DC hızlı şarj."
     },
@@ -271,7 +271,7 @@
       },
       "sourceUrl": "https://www.isarj.com/tarifeler/",
       "sourceType": "official",
-      "checkedAt": "2026-12-25T08:10:57+03:00",
+      "checkedAt": "2026-12-25T13:58:07+03:00",
       "stale": false,
       "note": null
     },
@@ -294,7 +294,7 @@
       },
       "sourceUrl": "https://lumicle.com.tr",
       "sourceType": "official",
-      "checkedAt": "2026-12-25T08:10:57+03:00",
+      "checkedAt": "2026-12-25T13:58:07+03:00",
       "stale": false,
       "note": null
     },
@@ -317,7 +317,7 @@
       },
       "sourceUrl": "https://www.mig-go.com/",
       "sourceType": "official",
-      "checkedAt": "2026-12-25T08:10:57+03:00",
+      "checkedAt": "2026-12-25T13:58:07+03:00",
       "stale": false,
       "note": null
     },
@@ -340,8 +340,8 @@
       },
       "sourceUrl": "https://mkssarj.com/tarife",
       "sourceType": "official",
-      "checkedAt": "2026-12-24T23:27:57+03:00",
-      "stale": true,
+      "checkedAt": "2026-12-25T13:58:07+03:00",
+      "stale": false,
       "note": null
     },
     {
@@ -363,7 +363,7 @@
       },
       "sourceUrl": "https://www.nevasarj.com/sayfalar/istasyonlarimiz/arac-sarj-ac-dc-kwh-fiyat-tarifeleri.html",
       "sourceType": "official",
-      "checkedAt": "2026-12-25T08:10:57+03:00",
+      "checkedAt": "2026-12-25T13:58:07+03:00",
       "stale": false,
       "note": null
     },
@@ -386,7 +386,7 @@
       },
       "sourceUrl": "https://oncharge.com.tr/fiyatlar",
       "sourceType": "official",
-      "checkedAt": "2026-12-25T08:10:57+03:00",
+      "checkedAt": "2026-12-25T13:58:07+03:00",
       "stale": false,
       "note": "Lokasyon veya sokete göre değişebilir."
     },
@@ -409,7 +409,7 @@
       },
       "sourceUrl": "https://www.oto-jet.com.tr/fiyatlarimiz",
       "sourceType": "official",
-      "checkedAt": "2026-12-25T08:10:57+03:00",
+      "checkedAt": "2026-12-25T13:58:07+03:00",
       "stale": false,
       "note": null
     },
@@ -432,7 +432,7 @@
       },
       "sourceUrl": "https://otopriz.com.tr/uyelik-ve-tarifeler",
       "sourceType": "official",
-      "checkedAt": "2026-12-25T08:10:57+03:00",
+      "checkedAt": "2026-12-25T13:58:07+03:00",
       "stale": false,
       "note": "Alt uç lokasyon bazlı indirimli fiyattır."
     },
@@ -455,7 +455,7 @@
       },
       "sourceUrl": "https://www.otowatt.com.tr/tarifelerimiz",
       "sourceType": "official",
-      "checkedAt": "2026-12-25T08:10:57+03:00",
+      "checkedAt": "2026-12-25T13:58:07+03:00",
       "stale": false,
       "note": "Bazı lokasyonlarda indirimli: AC 9,49 / DC 10,99 TL."
     },
@@ -478,7 +478,7 @@
       },
       "sourceUrl": "https://ovolt.com.tr/tarifeler",
       "sourceType": "official",
-      "checkedAt": "2026-12-25T08:10:57+03:00",
+      "checkedAt": "2026-12-25T13:58:07+03:00",
       "stale": false,
       "note": "DC fiyatı istasyona göre değişir."
     },
@@ -501,7 +501,7 @@
       },
       "sourceUrl": "https://www.petrolofisi.com.tr/urun-ve-hizmetler/e-power",
       "sourceType": "official",
-      "checkedAt": "2026-12-25T08:10:57+03:00",
+      "checkedAt": "2026-12-25T13:58:07+03:00",
       "stale": false,
       "note": "Fiyat soket tipine göre değişebilir."
     },
@@ -524,7 +524,7 @@
       },
       "sourceUrl": "https://powersarj.com/fiyatlandirma/",
       "sourceType": "official",
-      "checkedAt": "2026-12-25T08:10:57+03:00",
+      "checkedAt": "2026-12-25T13:58:07+03:00",
       "stale": false,
       "note": null
     },
@@ -547,7 +547,7 @@
       },
       "sourceUrl": "https://rstchargepoint.com/",
       "sourceType": "official",
-      "checkedAt": "2026-12-25T08:10:57+03:00",
+      "checkedAt": "2026-12-25T13:58:07+03:00",
       "stale": false,
       "note": null
     },
@@ -571,7 +571,7 @@
       "sourceUrl": "https://www.sarjmatik.com.tr/ChargingPrices/",
       "sourceType": "official",
       "checkedAt": "2026-12-25T08:10:57+03:00",
-      "stale": false,
+      "stale": true,
       "note": null
     },
     {
@@ -594,7 +594,7 @@
       "sourceUrl": "https://sarjon.com.tr/fiyatlar/",
       "sourceType": "official",
       "checkedAt": "2026-12-25T08:10:57+03:00",
-      "stale": false,
+      "stale": true,
       "note": "DC fiyatı lokasyona göre değişir."
     },
     {
@@ -634,7 +634,7 @@
       },
       "sourceUrl": "https://toger.co/en",
       "sourceType": "official",
-      "checkedAt": "2026-12-25T08:10:57+03:00",
+      "checkedAt": "2026-12-25T13:58:07+03:00",
       "stale": false,
       "note": null
     },
@@ -657,7 +657,7 @@
       },
       "sourceUrl": "https://torasarj.com/fiyatlar/",
       "sourceType": "official",
-      "checkedAt": "2026-12-25T08:10:57+03:00",
+      "checkedAt": "2026-12-25T13:58:07+03:00",
       "stale": false,
       "note": null
     },
@@ -680,7 +680,7 @@
       },
       "sourceUrl": "https://trugo.com.tr/price",
       "sourceType": "official",
-      "checkedAt": "2026-12-25T08:10:57+03:00",
+      "checkedAt": "2026-12-25T13:58:07+03:00",
       "stale": false,
       "note": "DC fiyatı lokasyona göre aralık içinde değişir."
     },
@@ -703,7 +703,7 @@
       },
       "sourceUrl": "https://tuncmatikcharge.com/fiyatlar/",
       "sourceType": "official",
-      "checkedAt": "2026-12-25T08:10:57+03:00",
+      "checkedAt": "2026-12-25T13:58:07+03:00",
       "stale": false,
       "note": null
     },
@@ -726,7 +726,7 @@
       },
       "sourceUrl": "https://varr.com.tr/",
       "sourceType": "official",
-      "checkedAt": "2026-12-25T08:10:57+03:00",
+      "checkedAt": "2026-12-25T13:58:07+03:00",
       "stale": false,
       "note": "DC fiyatı doğrulanamadı; Varr uygulamasından bakın."
     },
@@ -772,7 +772,7 @@
       },
       "sourceUrl": "https://www.watmobilite.com/cozumler/kamusal-alanlar",
       "sourceType": "official",
-      "checkedAt": "2026-12-25T08:10:57+03:00",
+      "checkedAt": "2026-12-25T13:58:07+03:00",
       "stale": false,
       "note": "Fiyat lokasyona göre aralık içinde değişir."
     },
@@ -795,7 +795,7 @@
       },
       "sourceUrl": "https://www.zeplinenerji.com/",
       "sourceType": "official",
-      "checkedAt": "2026-12-25T08:10:57+03:00",
+      "checkedAt": "2026-12-25T13:58:07+03:00",
       "stale": false,
       "note": null
     },
@@ -818,7 +818,7 @@
       },
       "sourceUrl": "https://zes.net/tr/fiyatlandirma",
       "sourceType": "official",
-      "checkedAt": "2026-12-25T08:10:57+03:00",
+      "checkedAt": "2026-12-25T13:58:07+03:00",
       "stale": false,
       "note": "Fiyat lokasyona göre değişebilir."
     }
