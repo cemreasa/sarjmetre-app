@@ -15,7 +15,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T07:58:48+03:00",
+      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
       "lastOfficial": {
         "ac": [
           10.99,
@@ -44,7 +44,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T07:58:48+03:00",
+      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
       "lastOfficial": {
         "ac": [
           9.95,
@@ -73,7 +73,7 @@
           "changedAt": null
         }
       },
-      "consecutiveFailures": 9,
+      "consecutiveFailures": 10,
       "lastError": "robots.txt bu sayfaya izin vermiyor",
       "failingSince": "2026-12-24T18:53:44+03:00"
     },
@@ -92,7 +92,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T07:58:48+03:00",
+      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
       "lastOfficial": {
         "ac": [
           9.99,
@@ -121,7 +121,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T07:58:48+03:00",
+      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
       "lastOfficial": {
         "ac": [
           7.92,
@@ -150,7 +150,7 @@
           "changedAt": null
         }
       },
-      "consecutiveFailures": 9,
+      "consecutiveFailures": 10,
       "lastError": "HTTP 429",
       "failingSince": "2026-12-24T18:53:44+03:00"
     },
@@ -164,7 +164,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T07:58:48+03:00",
+      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
       "lastOfficial": {
         "ac": null,
         "dc": [
@@ -190,7 +190,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T07:58:48+03:00",
+      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
       "lastOfficial": {
         "ac": [
           9.99,
@@ -219,7 +219,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T07:58:48+03:00",
+      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
       "lastOfficial": {
         "ac": [
           9.99,
@@ -248,7 +248,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T07:58:48+03:00",
+      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
       "lastOfficial": {
         "ac": [
           10.99,
@@ -277,7 +277,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T07:58:48+03:00",
+      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
       "lastOfficial": {
         "ac": [
           10.9,
@@ -306,7 +306,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T07:58:48+03:00",
+      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
       "lastOfficial": {
         "ac": [
           9.5,
@@ -335,7 +335,7 @@
           "changedAt": null
         }
       },
-      "consecutiveFailures": 9,
+      "consecutiveFailures": 10,
       "lastError": "sayfada 'kWh' geçmiyor (içerik JS ile yükleniyor olabilir)",
       "failingSince": "2026-12-24T18:53:44+03:00"
     },
@@ -354,7 +354,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T07:58:48+03:00",
+      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
       "lastOfficial": {
         "ac": [
           10.99,
@@ -394,8 +394,8 @@
           null
         ]
       },
-      "consecutiveFailures": 0,
-      "lastError": null,
+      "consecutiveFailures": 1,
+      "lastError": "bağlantı hatası: The read operation timed out",
       "pending": {
         "ac": [
           10.99,
@@ -405,7 +405,8 @@
           10.99,
           null
         ]
-      }
+      },
+      "failingSince": "2026-12-26T13:48:48+03:00"
     },
     "beefull": {
       "published": {
@@ -422,7 +423,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T07:58:48+03:00",
+      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
       "lastOfficial": {
         "ac": [
           9.9,
@@ -451,7 +452,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T07:58:48+03:00",
+      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
       "lastOfficial": {
         "ac": [
           9.9,
@@ -480,7 +481,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T07:58:48+03:00",
+      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
       "lastOfficial": {
         "ac": [
           9.49,
@@ -509,7 +510,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T07:58:48+03:00",
+      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
       "lastOfficial": {
         "ac": [
           9.9,
@@ -538,7 +539,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T07:58:48+03:00",
+      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
       "lastOfficial": {
         "ac": [
           9.99,
@@ -569,7 +570,7 @@
       },
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-26T07:58:48+03:00",
+      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
       "lastOfficial": {
         "ac": [
           9.5,
@@ -596,7 +597,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T07:58:48+03:00",
+      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
       "lastOfficial": {
         "ac": [
           9.9,
@@ -625,7 +626,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T07:58:48+03:00",
+      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
       "lastOfficial": {
         "ac": [
           9.9,
@@ -654,7 +655,7 @@
           "changedAt": null
         }
       },
-      "consecutiveFailures": 3,
+      "consecutiveFailures": 4,
       "lastError": "robots.txt bu sayfaya izin vermiyor",
       "lastSuccessAt": "2026-12-25T08:10:57+03:00",
       "lastOfficial": {
@@ -684,7 +685,7 @@
           "changedAt": "2026-09-21T00:00:00+03:00"
         }
       },
-      "lastSuccessAt": "2026-12-26T07:58:48+03:00",
+      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
       "lastOfficial": {
         "ac": [
           8.99,
@@ -712,7 +713,7 @@
       }
     },
     "i-sarj": {
-      "lastSuccessAt": "2026-12-26T07:58:48+03:00",
+      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
       "lastOfficial": {
         "ac": [
           9.98,
@@ -766,7 +767,7 @@
           null
         ]
       },
-      "consecutiveFailures": 1,
+      "consecutiveFailures": 2,
       "lastError": "AC fiyatı bulunamadı (etiketler: ['\\\\bac\\\\b'])",
       "failingSince": "2026-12-26T07:58:48+03:00"
     },
@@ -785,7 +786,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T07:58:48+03:00",
+      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
       "lastOfficial": {
         "ac": [
           9.99,
@@ -814,7 +815,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T07:58:48+03:00",
+      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
       "lastOfficial": {
         "ac": [
           9.99,
@@ -843,7 +844,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T07:58:48+03:00",
+      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
       "lastOfficial": {
         "ac": [
           10.99,
@@ -872,7 +873,7 @@
           "changedAt": null
         }
       },
-      "consecutiveFailures": 9,
+      "consecutiveFailures": 10,
       "lastError": "HTTP 429",
       "failingSince": "2026-12-24T18:53:44+03:00"
     },
@@ -891,7 +892,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T07:58:48+03:00",
+      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
       "lastOfficial": {
         "ac": [
           9.9,
@@ -920,7 +921,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T07:58:48+03:00",
+      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
       "lastOfficial": {
         "ac": [
           5.9,
@@ -987,9 +988,9 @@
     "evbee": {}
   },
   "schemaVersion": 1,
-  "lastWriteAt": "2026-12-26T07:58:48+03:00",
-  "contentHash": "c3e22f3b",
-  "pricesUpdatedAt": "2026-12-26T07:58:48+03:00",
+  "lastWriteAt": "2026-12-26T13:48:48+03:00",
+  "contentHash": "1cec14fc",
+  "pricesUpdatedAt": "2026-12-26T13:48:48+03:00",
   "robots": {
     "https://esarj.com/fiyatlandirma": {
       "checkedAt": "2026-12-25T19:55:48+03:00",
