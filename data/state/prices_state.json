@@ -15,7 +15,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
+      "lastSuccessAt": "2026-12-26T19:51:27+03:00",
       "lastOfficial": {
         "ac": [
           10.99,
@@ -44,7 +44,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
+      "lastSuccessAt": "2026-12-26T19:51:27+03:00",
       "lastOfficial": {
         "ac": [
           9.95,
@@ -73,7 +73,7 @@
           "changedAt": null
         }
       },
-      "consecutiveFailures": 10,
+      "consecutiveFailures": 11,
       "lastError": "robots.txt bu sayfaya izin vermiyor",
       "failingSince": "2026-12-24T18:53:44+03:00"
     },
@@ -92,7 +92,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
+      "lastSuccessAt": "2026-12-26T19:51:27+03:00",
       "lastOfficial": {
         "ac": [
           9.99,
@@ -121,7 +121,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
+      "lastSuccessAt": "2026-12-26T19:51:27+03:00",
       "lastOfficial": {
         "ac": [
           7.92,
@@ -150,7 +150,7 @@
           "changedAt": null
         }
       },
-      "consecutiveFailures": 10,
+      "consecutiveFailures": 11,
       "lastError": "HTTP 429",
       "failingSince": "2026-12-24T18:53:44+03:00"
     },
@@ -164,7 +164,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
+      "lastSuccessAt": "2026-12-26T19:51:27+03:00",
       "lastOfficial": {
         "ac": null,
         "dc": [
@@ -190,7 +190,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
+      "lastSuccessAt": "2026-12-26T19:51:27+03:00",
       "lastOfficial": {
         "ac": [
           9.99,
@@ -219,7 +219,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
+      "lastSuccessAt": "2026-12-26T19:51:27+03:00",
       "lastOfficial": {
         "ac": [
           9.99,
@@ -248,7 +248,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
+      "lastSuccessAt": "2026-12-26T19:51:27+03:00",
       "lastOfficial": {
         "ac": [
           10.99,
@@ -277,7 +277,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
+      "lastSuccessAt": "2026-12-26T19:51:27+03:00",
       "lastOfficial": {
         "ac": [
           10.9,
@@ -306,7 +306,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
+      "lastSuccessAt": "2026-12-26T19:51:27+03:00",
       "lastOfficial": {
         "ac": [
           9.5,
@@ -335,7 +335,7 @@
           "changedAt": null
         }
       },
-      "consecutiveFailures": 10,
+      "consecutiveFailures": 11,
       "lastError": "sayfada 'kWh' geçmiyor (içerik JS ile yükleniyor olabilir)",
       "failingSince": "2026-12-24T18:53:44+03:00"
     },
@@ -354,7 +354,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
+      "lastSuccessAt": "2026-12-26T19:51:27+03:00",
       "lastOfficial": {
         "ac": [
           10.99,
@@ -377,36 +377,25 @@
           "changedAt": null
         },
         "dc": {
-          "price": 13.99,
+          "price": 10.99,
           "maxPrice": null,
-          "previousPrice": null,
-          "changedAt": null
+          "previousPrice": 13.99,
+          "changedAt": "2026-12-26T19:51:27+03:00"
         }
       },
-      "lastSuccessAt": "2026-12-25T19:55:48+03:00",
+      "lastSuccessAt": "2026-12-26T19:51:27+03:00",
       "lastOfficial": {
         "ac": [
           10.99,
           null
         ],
         "dc": [
-          13.99,
-          null
-        ]
-      },
-      "consecutiveFailures": 1,
-      "lastError": "bağlantı hatası: The read operation timed out",
-      "pending": {
-        "ac": [
-          10.99,
-          null
-        ],
-        "dc": [
           10.99,
           null
         ]
       },
-      "failingSince": "2026-12-26T13:48:48+03:00"
+      "consecutiveFailures": 0,
+      "lastError": null
     },
     "beefull": {
       "published": {
@@ -423,7 +412,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
+      "lastSuccessAt": "2026-12-26T19:51:27+03:00",
       "lastOfficial": {
         "ac": [
           9.9,
@@ -452,7 +441,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
+      "lastSuccessAt": "2026-12-26T19:51:27+03:00",
       "lastOfficial": {
         "ac": [
           9.9,
@@ -492,8 +481,9 @@
           null
         ]
       },
-      "consecutiveFailures": 0,
-      "lastError": null
+      "consecutiveFailures": 1,
+      "lastError": "HTTP 522",
+      "failingSince": "2026-12-26T19:51:27+03:00"
     },
     "toger": {
       "published": {
@@ -510,7 +500,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
+      "lastSuccessAt": "2026-12-26T19:51:27+03:00",
       "lastOfficial": {
         "ac": [
           9.9,
@@ -539,7 +529,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
+      "lastSuccessAt": "2026-12-26T19:51:27+03:00",
       "lastOfficial": {
         "ac": [
           9.99,
@@ -570,7 +560,7 @@
       },
       "consecutiveFailures": 0,
       "lastError": null,
-      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
+      "lastSuccessAt": "2026-12-26T19:51:27+03:00",
       "lastOfficial": {
         "ac": [
           9.5,
@@ -597,7 +587,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
+      "lastSuccessAt": "2026-12-26T19:51:27+03:00",
       "lastOfficial": {
         "ac": [
           9.9,
@@ -626,7 +616,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
+      "lastSuccessAt": "2026-12-26T19:51:27+03:00",
       "lastOfficial": {
         "ac": [
           9.9,
@@ -655,7 +645,7 @@
           "changedAt": null
         }
       },
-      "consecutiveFailures": 4,
+      "consecutiveFailures": 5,
       "lastError": "robots.txt bu sayfaya izin vermiyor",
       "lastSuccessAt": "2026-12-25T08:10:57+03:00",
       "lastOfficial": {
@@ -685,7 +675,7 @@
           "changedAt": "2026-09-21T00:00:00+03:00"
         }
       },
-      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
+      "lastSuccessAt": "2026-12-26T19:51:27+03:00",
       "lastOfficial": {
         "ac": [
           8.99,
@@ -713,7 +703,7 @@
       }
     },
     "i-sarj": {
-      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
+      "lastSuccessAt": "2026-12-26T19:51:27+03:00",
       "lastOfficial": {
         "ac": [
           9.98,
@@ -767,8 +757,8 @@
           null
         ]
       },
-      "consecutiveFailures": 2,
-      "lastError": "AC fiyatı bulunamadı (etiketler: ['\\\\bac\\\\b'])",
+      "consecutiveFailures": 3,
+      "lastError": "DC fiyatı bulunamadı (etiketler: ['\\\\bdc\\\\b'])",
       "failingSince": "2026-12-26T07:58:48+03:00"
     },
     "lumicle": {
@@ -797,8 +787,9 @@
           null
         ]
       },
-      "consecutiveFailures": 0,
-      "lastError": null
+      "consecutiveFailures": 1,
+      "lastError": "bağlantı hatası: [Errno 101] Network is unreachable",
+      "failingSince": "2026-12-26T19:51:27+03:00"
     },
     "tora": {
       "published": {
@@ -815,7 +806,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
+      "lastSuccessAt": "2026-12-26T19:51:27+03:00",
       "lastOfficial": {
         "ac": [
           9.99,
@@ -844,7 +835,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
+      "lastSuccessAt": "2026-12-26T19:51:27+03:00",
       "lastOfficial": {
         "ac": [
           10.99,
@@ -873,7 +864,7 @@
           "changedAt": null
         }
       },
-      "consecutiveFailures": 10,
+      "consecutiveFailures": 11,
       "lastError": "HTTP 429",
       "failingSince": "2026-12-24T18:53:44+03:00"
     },
@@ -892,7 +883,7 @@
           "changedAt": null
         }
       },
-      "lastSuccessAt": "2026-12-26T13:48:48+03:00",
+      "lastSuccessAt": "2026-12-26T19:51:27+03:00",
       "lastOfficial": {
         "ac": [
           9.9,
@@ -932,8 +923,9 @@
           null
         ]
       },
-      "consecutiveFailures": 0,
-      "lastError": null
+      "consecutiveFailures": 1,
+      "lastError": "bağlantı hatası: [Errno 101] Network is unreachable",
+      "failingSince": "2026-12-26T19:51:27+03:00"
     },
     "astorsarj": {
       "published": {
@@ -988,9 +980,9 @@
     "evbee": {}
   },
   "schemaVersion": 1,
-  "lastWriteAt": "2026-12-26T13:48:48+03:00",
-  "contentHash": "1cec14fc",
-  "pricesUpdatedAt": "2026-12-26T13:48:48+03:00",
+  "lastWriteAt": "2026-12-26T19:51:27+03:00",
+  "contentHash": "d5e81615",
+  "pricesUpdatedAt": "2026-12-26T19:51:27+03:00",
   "robots": {
     "https://esarj.com/fiyatlandirma": {
       "checkedAt": "2026-12-25T19:55:48+03:00",
