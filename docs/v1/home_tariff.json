@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "checkedAt": "2026-12-27T21:15:00+03:00",
+ "checkedAt": "2026-12-27T20:30:00+03:00",
  "validFrom": "2026-04-04T00:00:00+03:00",
  "note": "Mesken, tek zamanlı tarife (₺/kWh). lowEnergy, highEnergy ve distribution vergisizdir; vergili fiyat = (enerji × 1,05 + dağıtım) × 1,10. overLimit, yıllık sınırı aşan evin vergiler dahil fiyatıdır: piyasaya göre her ay değişir, price yılın yaklaşık ortalamasıdır.",
  "lowEnergy": 0.494065,
