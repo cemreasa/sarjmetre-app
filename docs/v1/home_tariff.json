@@ -1,0 +1,16 @@
+{
+ "schemaVersion": 1,
+ "checkedAt": "2026-12-27T21:15:00+03:00",
+ "validFrom": "2026-04-04T00:00:00+03:00",
+ "note": "Mesken, tek zamanlı tarife (₺/kWh). lowEnergy, highEnergy ve distribution vergisizdir; vergili fiyat = (enerji × 1,05 + dağıtım) × 1,10. overLimit, yıllık sınırı aşan evin vergiler dahil fiyatıdır: piyasaya göre her ay değişir, price yılın yaklaşık ortalamasıdır.",
+ "lowEnergy": 0.494065,
+ "highEnergy": 1.895808,
+ "distribution": 2.4249,
+ "energyTax": 0.05,
+ "vat": 0.10,
+ "lowTierPerDay": 8,
+ "announcedBillFor100kWh": 323.8,
+ "overLimit": {"price": 6.0, "lowest": 4.1, "highest": 7.0, "period": "Ocak–Aralık 2026"},
+ "yearlyLimits": {"2025": 5000, "2026": 4000, "2027": 3000},
+ "source": {"name": "EPDK", "url": "https://www.epdk.gov.tr/Detay/Icerik/3-1327/elektrik-faturalarina-esas-tarife-tablolari"}
+}
