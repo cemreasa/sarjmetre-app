@@ -1,415 +1,415 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T07:58:53+03:00",
-  "checkedAt": "2026-12-31T08:11:58+03:00",
+  "updatedAt": "2027-01-01T08:15:26+03:00",
+  "checkedAt": "2027-01-01T08:15:26+03:00",
   "source": {
     "name": "EPDK; derleyen: Güncel Akaryakıt Fiyatları",
     "url": "https://guncelakaryakitfiyatlari.com"
   },
   "provinces": {
     "adana": {
-      "gasoline": 79.1,
-      "diesel": 91.1,
+      "gasoline": 79.3,
+      "diesel": 86.36,
       "lpg": 47.92
     },
     "adiyaman": {
-      "gasoline": 79.5,
-      "diesel": 91.49,
+      "gasoline": 79.7,
+      "diesel": 86.75,
       "lpg": 48.07
     },
     "afyonkarahisar": {
-      "gasoline": 79.4,
-      "diesel": 91.5,
+      "gasoline": 79.6,
+      "diesel": 86.65,
       "lpg": 47.71
     },
     "agri": {
-      "gasoline": 79.9,
-      "diesel": 91.86,
+      "gasoline": 80.1,
+      "diesel": 87.12,
       "lpg": 49.48
     },
     "aksaray": {
-      "gasoline": 79.21,
-      "diesel": 91.17,
+      "gasoline": 79.41,
+      "diesel": 86.44,
       "lpg": 48.08
     },
     "amasya": {
-      "gasoline": 78.9,
-      "diesel": 90.9,
-      "lpg": 48.32
+      "gasoline": 79.1,
+      "diesel": 86.1,
+      "lpg": 48.34
     },
     "ankara": {
-      "gasoline": 78.3,
-      "diesel": 90.3,
+      "gasoline": 78.5,
+      "diesel": 85.5,
       "lpg": 47.95
     },
     "antalya": {
-      "gasoline": 79.53,
-      "diesel": 91.6,
+      "gasoline": 79.72,
+      "diesel": 86.77,
       "lpg": 47.85
     },
     "ardahan": {
-      "gasoline": 79.4,
-      "diesel": 91.4,
+      "gasoline": 79.62,
+      "diesel": 86.64,
       "lpg": 49.05
     },
     "artvin": {
-      "gasoline": 79.23,
-      "diesel": 91.2,
+      "gasoline": 79.4,
+      "diesel": 86.43,
       "lpg": 49.12
     },
     "aydin": {
-      "gasoline": 78.8,
-      "diesel": 90.8,
+      "gasoline": 79.01,
+      "diesel": 85.98,
       "lpg": 47.71
     },
     "balikesir": {
-      "gasoline": 78.9,
-      "diesel": 90.9,
+      "gasoline": 79.11,
+      "diesel": 86.04,
       "lpg": 47.65
     },
     "bartin": {
-      "gasoline": 78.7,
-      "diesel": 90.5,
+      "gasoline": 79.0,
+      "diesel": 85.79,
       "lpg": 47.9
     },
     "batman": {
-      "gasoline": 79.8,
-      "diesel": 91.9,
+      "gasoline": 80.02,
+      "diesel": 87.1,
       "lpg": 48.29
     },
     "bayburt": {
-      "gasoline": 79.2,
-      "diesel": 91.2,
+      "gasoline": 79.4,
+      "diesel": 86.43,
       "lpg": 48.81
     },
     "bilecik": {
-      "gasoline": 78.3,
-      "diesel": 90.05,
+      "gasoline": 78.55,
+      "diesel": 85.27,
       "lpg": 47.51
     },
     "bingol": {
-      "gasoline": 79.9,
-      "diesel": 92.0,
+      "gasoline": 80.19,
+      "diesel": 87.2,
       "lpg": 48.4
     },
     "bitlis": {
-      "gasoline": 80.0,
-      "diesel": 92.0,
+      "gasoline": 80.22,
+      "diesel": 87.3,
       "lpg": 48.29
     },
     "bolu": {
-      "gasoline": 78.38,
-      "diesel": 90.1,
+      "gasoline": 78.69,
+      "diesel": 85.4,
       "lpg": 47.54
     },
     "burdur": {
-      "gasoline": 79.4,
-      "diesel": 91.45,
+      "gasoline": 79.6,
+      "diesel": 86.65,
       "lpg": 47.96
     },
     "bursa": {
-      "gasoline": 78.4,
-      "diesel": 90.19,
+      "gasoline": 78.6,
+      "diesel": 85.41,
       "lpg": 47.39
     },
     "canakkale": {
-      "gasoline": 79.0,
-      "diesel": 90.9,
+      "gasoline": 79.12,
+      "diesel": 86.15,
       "lpg": 47.37
     },
     "cankiri": {
-      "gasoline": 78.73,
-      "diesel": 90.7,
+      "gasoline": 78.92,
+      "diesel": 85.9,
       "lpg": 48.14
     },
     "corum": {
-      "gasoline": 78.93,
-      "diesel": 90.9,
+      "gasoline": 79.2,
+      "diesel": 86.13,
       "lpg": 48.12
     },
     "denizli": {
-      "gasoline": 79.1,
-      "diesel": 91.1,
+      "gasoline": 79.3,
+      "diesel": 86.27,
       "lpg": 47.75
     },
     "diyarbakir": {
-      "gasoline": 79.8,
-      "diesel": 91.9,
+      "gasoline": 80.0,
+      "diesel": 87.1,
       "lpg": 48.15
     },
     "duzce": {
-      "gasoline": 78.23,
-      "diesel": 90.0,
+      "gasoline": 78.5,
+      "diesel": 85.22,
       "lpg": 47.51
     },
     "edirne": {
-      "gasoline": 78.41,
-      "diesel": 90.4,
+      "gasoline": 78.6,
+      "diesel": 85.57,
       "lpg": 48.03
     },
     "elazig": {
-      "gasoline": 79.97,
-      "diesel": 91.9,
+      "gasoline": 80.22,
+      "diesel": 87.25,
       "lpg": 48.14
     },
     "erzincan": {
-      "gasoline": 79.33,
-      "diesel": 91.3,
+      "gasoline": 79.52,
+      "diesel": 86.55,
       "lpg": 48.82
     },
     "erzurum": {
-      "gasoline": 79.37,
-      "diesel": 91.31,
+      "gasoline": 79.51,
+      "diesel": 86.6,
       "lpg": 48.7
     },
     "eskisehir": {
-      "gasoline": 78.56,
-      "diesel": 90.3,
+      "gasoline": 78.8,
+      "diesel": 85.53,
       "lpg": 47.7
     },
     "gaziantep": {
-      "gasoline": 79.2,
-      "diesel": 91.2,
+      "gasoline": 79.41,
+      "diesel": 86.45,
       "lpg": 47.98
     },
     "giresun": {
-      "gasoline": 79.15,
-      "diesel": 91.1,
+      "gasoline": 79.33,
+      "diesel": 86.37,
       "lpg": 48.36
     },
     "gumushane": {
-      "gasoline": 79.1,
-      "diesel": 91.0,
+      "gasoline": 79.3,
+      "diesel": 86.3,
       "lpg": 48.71
     },
     "hakkari": {
-      "gasoline": 80.01,
-      "diesel": 92.0,
+      "gasoline": 80.27,
+      "diesel": 87.3,
       "lpg": 48.97
     },
     "hatay": {
-      "gasoline": 79.0,
-      "diesel": 91.0,
+      "gasoline": 79.2,
+      "diesel": 86.26,
       "lpg": 47.98
     },
     "igdir": {
-      "gasoline": 79.87,
-      "diesel": 91.84,
+      "gasoline": 80.1,
+      "diesel": 87.13,
       "lpg": 49.58
     },
     "isparta": {
-      "gasoline": 79.4,
-      "diesel": 91.5,
+      "gasoline": 79.61,
+      "diesel": 86.68,
       "lpg": 48.04
     },
     "istanbul": {
-      "gasoline": 77.31,
-      "diesel": 89.2,
+      "gasoline": 77.51,
+      "diesel": 84.35,
       "lpg": 47.76
     },
     "izmir": {
-      "gasoline": 78.6,
-      "diesel": 90.5,
+      "gasoline": 78.8,
+      "diesel": 85.73,
       "lpg": 47.64
     },
     "kahramanmaras": {
-      "gasoline": 79.3,
-      "diesel": 91.29,
+      "gasoline": 79.5,
+      "diesel": 86.56,
       "lpg": 47.95
     },
     "karabuk": {
-      "gasoline": 78.7,
-      "diesel": 90.49,
-      "lpg": 47.66
+      "gasoline": 78.83,
+      "diesel": 85.71,
+      "lpg": 47.67
     },
     "karaman": {
-      "gasoline": 79.2,
-      "diesel": 91.2,
+      "gasoline": 79.4,
+      "diesel": 86.45,
       "lpg": 48.24
     },
     "kars": {
-      "gasoline": 79.4,
-      "diesel": 91.38,
+      "gasoline": 79.6,
+      "diesel": 86.63,
       "lpg": 48.76
     },
     "kastamonu": {
-      "gasoline": 79.05,
-      "diesel": 91.0,
+      "gasoline": 79.21,
+      "diesel": 86.2,
       "lpg": 48.26
     },
     "kayseri": {
-      "gasoline": 79.3,
-      "diesel": 91.29,
+      "gasoline": 79.5,
+      "diesel": 86.5,
       "lpg": 48.04
     },
     "kilis": {
-      "gasoline": 79.02,
-      "diesel": 91.0,
+      "gasoline": 79.2,
+      "diesel": 86.24,
       "lpg": 47.63
     },
     "kirikkale": {
-      "gasoline": 78.61,
-      "diesel": 90.6,
+      "gasoline": 78.81,
+      "diesel": 85.8,
       "lpg": 47.91
     },
     "kirklareli": {
-      "gasoline": 78.43,
-      "diesel": 90.39,
+      "gasoline": 78.64,
+      "diesel": 85.6,
       "lpg": 47.98
     },
     "kirsehir": {
-      "gasoline": 78.65,
-      "diesel": 90.6,
+      "gasoline": 78.83,
+      "diesel": 85.8,
       "lpg": 48.12
     },
     "kocaeli": {
-      "gasoline": 77.74,
-      "diesel": 89.5,
+      "gasoline": 78.0,
+      "diesel": 84.73,
       "lpg": 47.41
     },
     "konya": {
-      "gasoline": 79.3,
-      "diesel": 91.4,
+      "gasoline": 79.55,
+      "diesel": 86.66,
       "lpg": 47.98
     },
     "kutahya": {
-      "gasoline": 79.21,
-      "diesel": 91.0,
-      "lpg": 47.87
+      "gasoline": 79.5,
+      "diesel": 86.25,
+      "lpg": 47.89
     },
     "malatya": {
-      "gasoline": 79.5,
-      "diesel": 91.4,
+      "gasoline": 79.71,
+      "diesel": 86.72,
       "lpg": 48.1
     },
     "manisa": {
-      "gasoline": 78.69,
-      "diesel": 90.6,
+      "gasoline": 78.9,
+      "diesel": 85.85,
       "lpg": 47.66
     },
     "mardin": {
-      "gasoline": 79.8,
-      "diesel": 91.9,
+      "gasoline": 80.03,
+      "diesel": 87.1,
       "lpg": 48.11
     },
     "mersin": {
-      "gasoline": 79.11,
-      "diesel": 91.1,
+      "gasoline": 79.3,
+      "diesel": 86.39,
       "lpg": 48.01
     },
     "mugla": {
-      "gasoline": 79.17,
-      "diesel": 91.15,
+      "gasoline": 79.41,
+      "diesel": 86.32,
       "lpg": 47.81
     },
     "mus": {
-      "gasoline": 79.93,
-      "diesel": 91.9,
+      "gasoline": 80.11,
+      "diesel": 87.2,
       "lpg": 48.41
     },
     "nevsehir": {
-      "gasoline": 79.2,
-      "diesel": 91.2,
+      "gasoline": 79.4,
+      "diesel": 86.39,
       "lpg": 48.18
     },
     "nigde": {
-      "gasoline": 79.1,
-      "diesel": 91.09,
+      "gasoline": 79.3,
+      "diesel": 86.35,
       "lpg": 47.89
     },
     "ordu": {
-      "gasoline": 78.94,
-      "diesel": 90.88,
+      "gasoline": 79.1,
+      "diesel": 86.07,
       "lpg": 48.21
     },
     "osmaniye": {
-      "gasoline": 79.0,
-      "diesel": 91.0,
+      "gasoline": 79.21,
+      "diesel": 86.25,
       "lpg": 47.97
     },
     "rize": {
-      "gasoline": 79.1,
-      "diesel": 91.0,
+      "gasoline": 79.21,
+      "diesel": 86.26,
       "lpg": 48.74
     },
     "sakarya": {
-      "gasoline": 78.04,
-      "diesel": 89.8,
+      "gasoline": 78.3,
+      "diesel": 85.05,
       "lpg": 47.26
     },
     "samsun": {
-      "gasoline": 78.9,
-      "diesel": 90.9,
+      "gasoline": 79.12,
+      "diesel": 86.1,
       "lpg": 48.11
     },
     "sanliurfa": {
-      "gasoline": 79.41,
-      "diesel": 91.4,
+      "gasoline": 79.62,
+      "diesel": 86.7,
       "lpg": 48.06
     },
     "siirt": {
-      "gasoline": 79.84,
-      "diesel": 91.9,
+      "gasoline": 80.04,
+      "diesel": 87.1,
       "lpg": 48.17
     },
     "sinop": {
-      "gasoline": 78.97,
-      "diesel": 90.9,
+      "gasoline": 79.15,
+      "diesel": 86.1,
       "lpg": 48.34
     },
     "sirnak": {
-      "gasoline": 79.91,
-      "diesel": 91.99,
+      "gasoline": 80.11,
+      "diesel": 87.21,
       "lpg": 48.54
     },
     "sivas": {
-      "gasoline": 79.31,
-      "diesel": 91.3,
+      "gasoline": 79.51,
+      "diesel": 86.45,
       "lpg": 48.47
     },
     "tekirdag": {
-      "gasoline": 78.02,
-      "diesel": 90.0,
+      "gasoline": 78.2,
+      "diesel": 85.13,
       "lpg": 47.57
     },
     "tokat": {
-      "gasoline": 78.93,
-      "diesel": 90.9,
+      "gasoline": 79.11,
+      "diesel": 86.09,
       "lpg": 48.44
     },
     "trabzon": {
-      "gasoline": 79.04,
-      "diesel": 91.0,
+      "gasoline": 79.21,
+      "diesel": 86.29,
       "lpg": 48.47
     },
     "tunceli": {
-      "gasoline": 79.91,
-      "diesel": 91.93,
+      "gasoline": 80.04,
+      "diesel": 87.21,
       "lpg": 48.81
     },
     "usak": {
-      "gasoline": 79.1,
-      "diesel": 91.1,
+      "gasoline": 79.3,
+      "diesel": 86.29,
       "lpg": 47.79
     },
     "van": {
-      "gasoline": 79.9,
-      "diesel": 91.9,
+      "gasoline": 80.1,
+      "diesel": 87.15,
       "lpg": 48.42
     },
     "yalova": {
-      "gasoline": 78.04,
-      "diesel": 89.8,
+      "gasoline": 78.21,
+      "diesel": 85.02,
       "lpg": 47.19
     },
     "yozgat": {
-      "gasoline": 79.0,
-      "diesel": 90.9,
+      "gasoline": 79.2,
+      "diesel": 86.15,
       "lpg": 48.4
     },
     "zonguldak": {
-      "gasoline": 78.59,
-      "diesel": 90.3,
+      "gasoline": 78.79,
+      "diesel": 85.53,
       "lpg": 47.79
     }
   }
